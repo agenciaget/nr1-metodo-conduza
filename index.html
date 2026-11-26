@@ -158,10 +158,10 @@
       .btn:active { transform: translateY(2px); }
       .btn svg { width: 22px; height: 22px; flex: none; }
       .ancora { margin-top: 12px; text-align: center; line-height: 1.25; }
-      .ancora s { display: block; font-size: 17px; color: #7a8582; }
-      .ancora strong { display: block; margin-top: 2px; font-size: 23px; font-weight: 900; color: #0d5950; }
+      .ancora s, .valor s { display: block; font-size: 34px; line-height: 1.1; font-weight: 800; color: #6b7471; text-decoration: line-through; text-decoration-color: #dc2626; text-decoration-thickness: 3px; }
+      .economia { display: inline-block; margin: 8px 0 6px; padding: 5px 12px; border-radius: 999px; background: #dc2626; color: #fff; font-size: 16px; font-style: normal; font-weight: 800; }
+      .ancora strong { display: block; margin-top: 2px; font-size: 32px; line-height: 1.1; font-weight: 900; color: #0d5950; }
       .ancora span { display: block; margin-top: 2px; font-size: 18px; font-weight: 600; color: #4d625e; }
-      .valor s { display: block; margin-bottom: 6px; font-size: 19px; color: #7a8582; }
       .preco-linha { margin-top: 12px; text-align: center; font-size: 19px; font-weight: 700; }
       .selos { margin-top: 8px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; font-size: 16px; color: #4d625e; }
       .selos span { display: inline-flex; align-items: center; gap: 6px; }
@@ -191,6 +191,17 @@
       .balao { max-width: 88%; padding: 14px 18px; border: 2px solid #15302c; border-radius: 16px; background: #fff; box-shadow: 4px 4px 0 #d99a2b; font-weight: 700; font-size: 18px; line-height: 1.35; }
       .balao:nth-child(even) { align-self: flex-end; }
 
+      /* Na imprensa */
+      .noticias { margin-top: 24px; display: grid; gap: 16px; }
+      .noticia { overflow: hidden; border: 1px solid #e2ded2; border-radius: 18px; background: #fff; }
+      .noticia-img { aspect-ratio: 2 / 1; border-bottom: 1px solid #ebe7dc; overflow: hidden; }
+      .noticia-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+      .noticia-txt { padding: 16px 18px 18px; }
+      .noticia-fonte { display: flex; justify-content: space-between; gap: 12px; font-size: 15px; }
+      .noticia-fonte b { color: #14776a; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+      .noticia-fonte span { color: #7a8582; white-space: nowrap; }
+      .noticia-titulo { margin-top: 8px; font-size: 18px; font-weight: 700; line-height: 1.4; }
+
       /* Momento */
       .cards { margin-top: 26px; display: grid; gap: 14px; }
       .card-escuro { padding: 20px; border-radius: 18px; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .12); }
@@ -217,29 +228,31 @@
       .etapas { margin-top: 26px; display: grid; gap: 12px; }
       .etapa { display: flex; gap: 14px; padding: 18px; border-radius: 18px; background: #fff; }
       .etapa b.num { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex: none; border-radius: 50%; background: #f2c14e; color: #15302c; font-size: 19px; font-weight: 900; }
-      .etapa.bonus b.num { background: #14776a; color: #fff; }
+      .etapa-bonus { border: 2px solid #f2c14e; }
+      .etapa-bonus b.num { background: #d99a2b; color: #fff; font-size: 24px; }
+      .rotulo-bonus { display: inline-block; margin-bottom: 4px; padding: 2px 9px; border-radius: 6px; background: #fdf1d6; color: #9a6a12; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
       .etapa h3 { font-size: 20px; font-weight: 800; line-height: 1.25; }
       .etapa p { margin-top: 4px; font-size: 18px; color: #4d625e; }
       .etapa .sai { margin-top: 6px; font-size: 17px; font-weight: 700; color: #14776a; }
       .etapas + .btn { margin-top: 24px; }
 
       /* O que leva */
-      .docs { position: relative; height: 190px; margin: 26px auto 4px; max-width: 360px; }
+      .docs { position: relative; height: 240px; margin: 26px auto 6px; max-width: 360px; }
       .doc { position: absolute; width: 62%; padding: 14px; border-radius: 12px; background: #fff; box-shadow: 0 14px 30px -14px rgba(10, 47, 42, .4); }
-      .doc b { display: inline-block; padding: 4px 9px; border-radius: 6px; background: #d99a2b; color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
+      .doc b { display: inline-block; white-space: nowrap; padding: 4px 9px; border-radius: 6px; background: #d99a2b; color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
       .doc i { display: block; height: 8px; margin-top: 9px; border-radius: 4px; background: #e2e8e6; }
       .doc i:nth-of-type(2) { width: 80%; } .doc i:nth-of-type(3) { width: 60%; }
-      .doc.d1 { left: 0; top: 18px; transform: rotate(-4deg); }
-      .doc.d2 { right: 0; top: 0; transform: rotate(3deg); }
-      .doc.d3 { left: 18%; top: 96px; }
-      .ilustrativa { text-align: right; font-size: 13px; color: #7a8c88; max-width: 360px; margin: 0 auto; }
+      .doc.d1 { left: 0; top: 4px; transform: rotate(-3deg); }
+      .doc.d2 { right: 0; top: 62px; transform: rotate(3deg); }
+      .doc.d3 { left: 14%; top: 132px; }
+      .ilustrativa { position: relative; text-align: right; font-size: 13px; color: #7a8c88; max-width: 360px; margin: 0 auto; }
       .check { display: grid; gap: 12px; margin-top: 22px; }
       .check li { display: flex; gap: 12px; align-items: flex-start; font-size: 19px; font-weight: 600; line-height: 1.35; }
       .check li::before { content: ""; flex: none; width: 26px; height: 26px; margin-top: 1px; border-radius: 7px; background: #14776a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center / 16px no-repeat; }
       .verde .check li { color: #fff; }
       .bonus-titulo { margin-top: 30px; font-size: 21px; font-weight: 800; }
       .bonus { margin-top: 12px; display: grid; gap: 10px; }
-      .bonus div { padding: 16px 18px; border-left: 5px solid #d99a2b; border-radius: 12px; background: #fff; }
+      .bonus > div { padding: 16px 18px; border-left: 5px solid #d99a2b; border-radius: 12px; background: #fff; }
       .bonus h3 { font-size: 19px; font-weight: 800; }
       .bonus p { margin-top: 4px; font-size: 17px; color: #4d625e; }
 
@@ -285,7 +298,11 @@
       .faq details[open] summary::after { transform: rotate(45deg); }
       .faq p { margin-top: 10px; font-size: 18px; color: #3b524e; }
       .contato { margin-top: 24px; padding: 18px; border-radius: 16px; background: #fff; font-size: 18px; }
-      .contato a { font-weight: 700; color: #0d5950; word-break: break-word; }
+      .contato a { font-weight: 700; color: #0d5950; }
+      .contato-linha { display: block; }
+      .contato-linha + .contato-linha { margin-top: 6px; }
+      .contato .email { font-size: 16px; }
+      .nowrap { white-space: nowrap; }
 
       footer { background: #0a423b; color: #cfe6de; text-align: center; font-size: 15px; padding: 28px 20px 110px; line-height: 1.6; }
 
@@ -302,6 +319,7 @@
         section { padding: 80px 0; }
         .h2 { font-size: 40px; }
         .cards { grid-template-columns: repeat(3, 1fr); }
+        .noticias { grid-template-columns: 1fr 1fr; gap: 20px; }
         .caminhos { grid-template-columns: 1fr 1fr; }
         .etapas { grid-template-columns: 1fr 1fr; }
         .bonus { grid-template-columns: repeat(3, 1fr); }
@@ -318,6 +336,8 @@
         .hero .sub { font-size: 21px; max-width: 34ch; }
         .hero-cta { max-width: 460px; }
         .hero-cta .preco-linha, .hero-cta .selos, .hero-cta .ancora { justify-content: flex-start; text-align: left; }
+        /* Computador: sem botão nem preço na primeira dobra (decisão do Davi, 26/11). O primeiro botão é o do teste/etapas. */
+        .hero-cta { display: none; }
         .video { max-width: 340px; }
       }
 
@@ -358,7 +378,7 @@
             </div>
             <div class="hero-cta" id="cta-topo">
               <a class="btn" href="https://pay.hub.la/xhAQCwvuw5clsYsKnYmn">Quero implementar com método<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" /></svg></a>
-              <div class="ancora"><s>De R$ 697</s><strong>por 12x de R$ 30,18</strong><span>ou R$ 297 à vista</span></div>
+              <div class="ancora"><s>De R$ 697</s><em class="economia">Você economiza R$ 400</em><strong>por 12x de R$ 30,18</strong><span>ou R$ 297 à vista</span></div>
               <p class="selos"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Acesso imediato</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>7 dias de garantia</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Hubla</span></p>
             </div>
           </div>
@@ -378,6 +398,33 @@
             <p class="balao">Cada empresa nova vira um recomeço.</p>
           </div>
           <p class="lead">Informação sobre a NR-01 não falta. Falta um caminho que você siga do primeiro dia até a entrega. É isso que o Método Conduza organiza.</p>
+        </div>
+      </section>
+
+      <!-- 2b. Na imprensa (recortes da página anterior) -->
+      <section class="tom-claro">
+        <div class="wrap">
+          <p class="kicker">Está nas manchetes</p>
+          <h2 class="h2">A nova NR-01 já está valendo.</h2>
+          <p class="lead">Em vigor desde maio de 2026. Veja o que a imprensa está publicando:</p>
+          <div class="noticias">
+            <article class="noticia">
+              <div class="noticia-img"><img src="images/news/g1.jpg" alt="Reportagem do G1 sobre a nova NR-01" width="1280" height="640" loading="lazy" decoding="async" /></div>
+              <div class="noticia-txt"><p class="noticia-fonte"><b>G1</b><span>27/05/2026</span></p><p class="noticia-titulo">NR-1: o que muda para o trabalhador com a nova regra sobre saúde mental? Entenda impactos</p></div>
+            </article>
+            <article class="noticia">
+              <div class="noticia-img"><img src="images/news/contabeis.jpg" alt="Reportagem do Contábeis sobre a nova NR-01" width="1280" height="640" loading="lazy" decoding="async" /></div>
+              <div class="noticia-txt"><p class="noticia-fonte"><b>Contábeis</b><span>06/06/2026</span></p><p class="noticia-titulo">Empresas estão atentas para aumento de processos trabalhistas com nova NR-1 sobre saúde mental</p></div>
+            </article>
+            <article class="noticia">
+              <div class="noticia-img"><img src="images/news/tst.jpg" alt="Reportagem do TST · Justiça do Trabalho sobre a nova NR-01" width="1280" height="640" loading="lazy" decoding="async" /></div>
+              <div class="noticia-txt"><p class="noticia-fonte"><b>TST · Justiça do Trabalho</b><span>2026</span></p><p class="noticia-titulo">Nova NR-1 amplia prevenção de riscos para a saúde mental nos ambientes de trabalho</p></div>
+            </article>
+            <article class="noticia">
+              <div class="noticia-img"><img src="images/news/forbes.jpg" alt="Reportagem do Forbes Brasil sobre a nova NR-01" width="1280" height="640" loading="lazy" decoding="async" /></div>
+              <div class="noticia-txt"><p class="noticia-fonte"><b>Forbes Brasil</b><span>13/03/2025</span></p><p class="noticia-titulo">Crise de Saúde Mental no Brasil: Empresas Terão Que Adotar Medidas de Prevenção</p></div>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -437,7 +484,7 @@
             <li class="etapa"><b class="num">3</b><div><h3>Plano de ação</h3><p>Na ordem certa, com prazo realista.</p><p class="sai">Você sai com: um plano com prazos</p></div></li>
             <li class="etapa"><b class="num">4</b><div><h3>Documentação e evidências</h3><p>O que produzir e como organizar.</p><p class="sai">Você sai com: documentos prontos</p></div></li>
             <li class="etapa"><b class="num">5</b><div><h3>Gestão contínua</h3><p>Como manter a conformidade no dia a dia.</p><p class="sai">Você sai com: uma rotina de acompanhamento</p></div></li>
-            <li class="etapa bonus"><b class="num">+</b><div><h3>Bônus: preparação para fiscalizações</h3><p>O que apresentar e como se posicionar.</p></div></li>
+            <li class="etapa etapa-bonus"><b class="num">+</b><div><span class="rotulo-bonus">Bônus</span><h3>Preparação para fiscalizações</h3><p>O que apresentar e como se posicionar.</p><p class="sai">Você sai com: segurança na hora da fiscalização</p></div></li>
           </ol>
           <a class="btn" href="https://pay.hub.la/xhAQCwvuw5clsYsKnYmn">Quero seguir as 5 etapas</a>
         </div>
@@ -518,6 +565,7 @@
             </ul>
             <div class="valor">
               <s>De R$ 697</s>
+              <em class="economia">Você economiza R$ 400</em>
               <small>por 12x de</small>
               <strong>R$ 30,18</strong>
               <span>ou R$ 297 à vista</span>
@@ -545,7 +593,7 @@
             <div class="caminho c2"><h3>Entrar no Método Conduza</h3><ul><li>Hoje: acesso a tudo.</li><li>Esta semana: Etapa 1, com o passo a passo do lado.</li><li>Na próxima empresa: processo e modelos prontos.</li></ul></div>
           </div>
           <a class="btn" href="https://pay.hub.la/xhAQCwvuw5clsYsKnYmn">Escolho o caminho 2</a>
-          <p class="nota-preco">12x de R$ 30,18 ou R$ 297 à vista · 7 dias de garantia</p>
+          <p class="nota-preco"><span class="nowrap">12x de R$ 30,18 ou R$ 297 à vista</span> · <span class="nowrap">7 dias de garantia</span></p>
         </div>
       </section>
 
@@ -561,7 +609,7 @@
             <details><summary>Como recebo o acesso?</summary><p>Logo depois da compra, com o curso, os modelos e os bônus. O acesso ao curso é vitalício.</p></details>
             <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia incondicional.</p></details>
           </div>
-          <p class="contato">Dúvidas? WhatsApp <a href="https://wa.me/553899034066?text=Ol%C3%A1!%20Vim%20da%20p%C3%A1gina%20do%20M%C3%A9todo%20Conduza%20e%20estou%20com%20uma%20d%C3%BAvida." target="_blank" rel="noopener">(38) 9903-4066</a> · <a href="mailto:atendimento@conduzaocupacional.com.br">atendimento@conduzaocupacional.com.br</a></p>
+          <p class="contato"><span class="contato-linha">Dúvidas? WhatsApp <a class="nowrap" href="https://wa.me/553899034066?text=Ol%C3%A1!%20Vim%20da%20p%C3%A1gina%20do%20M%C3%A9todo%20Conduza%20e%20estou%20com%20uma%20d%C3%BAvida." target="_blank" rel="noopener">(38) 9903-4066</a></span><span class="contato-linha">E-mail: <a class="email" href="mailto:atendimento@conduzaocupacional.com.br">atendimento@<wbr />conduzaocupacional.com.br</a></span></p>
         </div>
       </section>
     </main>
