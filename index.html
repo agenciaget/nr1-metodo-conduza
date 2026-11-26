@@ -7,6 +7,7 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
     </script>
+    <!-- ===== VSL (VTurb): otimização e preloads do player (trocar junto com o bloco do player no <body>) ===== -->
     <script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
     <link rel="preload" href="https://scripts.converteai.net/9944376a-ad16-4896-9956-d022b999880d/players/6b00df0de251005fde8026a1/v4/player.js" as="script" />
     <link rel="preload" href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js" as="script" />
@@ -15,6 +16,7 @@
     <link rel="dns-prefetch" href="https://scripts.converteai.net" />
     <link rel="dns-prefetch" href="https://images.converteai.net" />
     <link rel="dns-prefetch" href="https://license.vturb.com" />
+    <!-- ===== fim VSL (VTurb) ===== -->
     <script>
       !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
@@ -164,19 +166,20 @@
       .topo { background: #0a423b; color: #e6f5ef; text-align: center; font-size: 16px; font-weight: 600; padding: 9px 16px; }
 
       /* Primeira tela */
-      .hero { padding: 22px 0 40px; }
-      .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; }
-      .logo { width: 150px; }
-      .hero .kicker { margin-top: 20px; }
-      .hero h1 { margin-top: 10px; font-size: 32px; line-height: 1.1; font-weight: 900; letter-spacing: -.025em; color: #0a2f2a; }
+      .hero { padding: 14px 0 40px; }
+      .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-areas: "texto" "video" "acao"; gap: 18px; }
+      .hero-texto { grid-area: texto; } .hero-video { grid-area: video; } .hero-acao { grid-area: acao; }
+      .logo { width: 120px; }
+      .hero .kicker { margin-top: 12px; font-size: 13px; }
+      .hero h1 { margin-top: 8px; font-size: 28px; line-height: 1.1; font-weight: 900; letter-spacing: -.025em; color: #0a2f2a; }
       .hero h1 em { font-style: normal; color: #14776a; }
-      .hero .sub { margin-top: 14px; font-size: 19px; color: #3b524e; }
-      .autor { margin-top: 18px; display: flex; align-items: center; gap: 14px; }
-      .autor img { width: 60px; height: 60px; border-radius: 50%; object-fit: cover; border: 3px solid #d99a2b; flex: none; }
+      .hero .sub { margin-top: 10px; font-size: 18px; line-height: 1.45; color: #3b524e; }
+      .autor { display: flex; align-items: center; justify-content: center; gap: 12px; }
+      .autor img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 3px solid #d99a2b; flex: none; }
       .autor strong { display: block; font-size: 18px; }
       .autor span { display: block; font-size: 16px; color: #4d625e; line-height: 1.35; }
-      .hero-cta { margin-top: 22px; }
-      .video { width: 100%; max-width: 360px; margin: 0 auto; border-radius: 20px; overflow: hidden; background: #000; box-shadow: 0 24px 50px -24px rgba(10, 47, 42, .55); }
+      .hero-cta { margin-top: 16px; }
+      .video { width: 100%; max-width: 280px; margin: 0 auto; border-radius: 20px; overflow: hidden; background: #000; box-shadow: 0 24px 50px -24px rgba(10, 47, 42, .55); }
 
       /* Dor */
       .baloes { margin-top: 26px; display: flex; flex-direction: column; gap: 12px; }
@@ -289,7 +292,7 @@
       .barra-preco span { font-size: 15px; color: #4d625e; }
       .barra .btn { min-height: 54px; padding: 10px 14px; font-size: 18px; border-bottom-width: 3px; }
 
-      @media (min-width: 400px) { .hero h1 { font-size: 35px; } }
+      @media (min-width: 400px) { .hero h1 { font-size: 30px; } .video { max-width: 300px; } }
       @media (min-width: 768px) {
         section { padding: 80px 0; }
         .h2 { font-size: 40px; }
@@ -302,7 +305,10 @@
       }
       @media (min-width: 1024px) {
         .hero { padding: 32px 0 64px; }
-        .hero-grid { grid-template-columns: minmax(0, 1fr) 340px; column-gap: 72px; align-items: center; }
+        .hero-grid { grid-template-columns: minmax(0, 1fr) 340px; grid-template-areas: "texto video" "acao video"; column-gap: 72px; row-gap: 24px; align-items: center; }
+        .hero-texto { align-self: end; } .hero-acao { align-self: start; }
+        .logo { width: 150px; } .hero .kicker { margin-top: 20px; font-size: 14px; }
+        .autor { justify-content: flex-start; }
         .hero h1 { font-size: 54px; }
         .hero .sub { font-size: 21px; max-width: 34ch; }
         .hero-cta { max-width: 460px; }
@@ -320,30 +326,35 @@
       <!-- 1. Primeira tela: título, preço e botão; vídeo abaixo do botão no celular e à direita no computador -->
       <section class="hero">
         <div class="wrap hero-grid">
-          <div>
+          <div class="hero-texto">
             <img class="logo" src="images/logo-metodo-conduza.png" alt="Método Conduza NR-01" width="1410" height="503" />
             <p class="kicker">Para quem vai implementar a NR-01 nas empresas</p>
             <h1>Implemente a NR-01 em cada cliente com segurança. <em>Sem começar do zero.</em></h1>
             <p class="sub">O passo a passo de um médico do trabalho, com modelos, checklists e plano de ação prontos para adaptar.</p>
+          </div>
+
+          <div class="hero-video">
+            <!-- ===== VSL (VTurb): ÚNICO ponto do player. Para trocar o vídeo, substitua este bloco
+                 e os preloads marcados "VSL (VTurb)" no <head>. Vídeo atual: vid-6b00df0de251005fde8026a1 ===== -->
+            <div class="video" id="vsl">
+              <vturb-smartplayer id="vid-6b00df0de251005fde8026a1" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>
+              <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/9944376a-ad16-4896-9956-d022b999880d/players/6b00df0de251005fde8026a1/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
+            </div>
+            <!-- ===== fim da VSL ===== -->
+          </div>
+
+          <div class="hero-acao">
             <div class="autor">
-              <img src="images/dr-roberson.jpg" alt="Dr. Roberson Caputo" width="120" height="120" />
+              <img src="images/dr-roberson.jpg" alt="Dr. Roberson Caputo" width="96" height="96" />
               <div>
                 <strong>Dr. Roberson Caputo</strong>
-                <span>Médico do Trabalho · Criador do Método Conduza</span>
-                <span>CRM-MG 31.127</span>
+                <span>Médico do Trabalho · CRM-MG 31.127</span>
               </div>
             </div>
             <div class="hero-cta" id="cta-topo">
               <a class="btn" href="https://pay.hub.la/xhAQCwvuw5clsYsKnYmn">Quero implementar com método<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" /></svg></a>
               <p class="preco-linha">R$ 297 à vista ou 12x de R$ 30,18</p>
               <p class="selos"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Acesso imediato</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>7 dias de garantia</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Hubla</span></p>
-            </div>
-          </div>
-          <div>
-            <div class="video" id="vsl">
-              <!-- VSL (VTurb): o mesmo vídeo da página anterior -->
-              <vturb-smartplayer id="vid-6b00df0de251005fde8026a1" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>
-              <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/9944376a-ad16-4896-9956-d022b999880d/players/6b00df0de251005fde8026a1/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
             </div>
           </div>
         </div>
