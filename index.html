@@ -314,6 +314,92 @@
       .barra-preco span { font-size: 15px; color: #4d625e; }
       .barra .btn { min-height: 54px; padding: 10px 14px; font-size: 18px; border-bottom-width: 3px; }
 
+
+      /* Para quem é */
+      .quem { padding-top: 8px; }
+      .publicos { margin-top: 24px; display: grid; gap: 12px; }
+      .publico { display: flex; gap: 14px; align-items: flex-start; padding: 18px; border-radius: 18px; background: #fff; border: 1px solid #ece7da; }
+      .publico-ic { display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; flex: none; border-radius: 14px; background: #e3efeb; color: #0d5950; }
+      .publico-ic svg { width: 24px; height: 24px; }
+      .publico h3 { font-size: 19px; font-weight: 800; line-height: 1.25; }
+      .publico p { margin-top: 4px; font-size: 17px; color: #4d625e; line-height: 1.4; }
+
+      /* O momento */
+      .lead-claro { color: #d7ebe4; }
+      .placar { margin-top: 24px; display: grid; gap: 8px; }
+      .placar-item { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 14px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .1); }
+      .placar-item span { font-size: 17px; font-weight: 600; color: #e6f5ef; }
+      .placar-item b { flex: none; padding: 5px 11px; border-radius: 999px; font-size: 14px; font-weight: 800; letter-spacing: .02em; }
+      .placar-item b.pausa { background: #4b5b57; color: #e6efec; }
+      .placar-item b.ativo { background: #f2c14e; color: #3b2a05; }
+      .placar-item b.alerta { background: #dc2626; color: #fff; }
+      .casos { margin-top: 18px; display: grid; gap: 14px; }
+      .caso { position: relative; padding: 22px 20px 20px; border-radius: 20px; background: #fff; color: #15302c; border-top: 6px solid #dc2626; box-shadow: 0 20px 40px -24px rgba(0, 0, 0, .6); }
+      .caso-rotulo { font-size: 14px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #b91c1c; }
+      .caso-valor { margin-top: 6px; font-size: 44px; line-height: 1; font-weight: 900; letter-spacing: -.03em; color: #0a2f2a; }
+      .caso-valor small { display: block; margin-top: 4px; font-size: 20px; letter-spacing: 0; color: #b91c1c; }
+      .caso-txt { margin-top: 12px; font-size: 18px; color: #3b524e; }
+      .caso-fonte { margin-top: 12px; padding-top: 10px; border-top: 1px solid #eee; font-size: 15px; font-weight: 600; color: #7a8582; }
+
+      /* O método: trilha */
+      .resumo-metodo { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+      .resumo-metodo span { padding: 8px 14px; border-radius: 999px; background: #fff; font-size: 16px; font-weight: 600; color: #4d625e; border: 1px solid #e4dfd2; }
+      .resumo-metodo b { color: #0d5950; font-weight: 900; }
+      .trilha { position: relative; margin-top: 26px; display: grid; gap: 14px; }
+      .trilha::before { content: ""; position: absolute; left: 23px; top: 24px; bottom: 24px; width: 3px; border-radius: 3px; background: linear-gradient(#f2c14e, #14776a); }
+      .passo { position: relative; display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 14px; align-items: start; }
+      .passo-num { position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; background: #0a423b; color: #fff; font-size: 21px; font-weight: 900; box-shadow: 0 0 0 5px #f1ece0; }
+      .passo-card { padding: 18px; border-radius: 18px; background: #fff; box-shadow: 0 12px 30px -22px rgba(10, 47, 42, .45); }
+      .passo-etapa { font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #9a6a12; }
+      .passo-card h3 { margin-top: 2px; font-size: 21px; font-weight: 800; line-height: 1.25; }
+      .passo-card > p:not(.passo-etapa):not(.entrega) { margin-top: 4px; font-size: 18px; color: #4d625e; }
+      .entrega { margin-top: 12px; display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 12px; background: #eaf5f1; font-size: 17px; color: #0d5950; line-height: 1.35; }
+      .entrega svg { width: 20px; height: 20px; flex: none; margin-top: 1px; padding: 3px; border-radius: 50%; background: #14776a; color: #fff; }
+      .passo-bonus .passo-num { background: #d99a2b; font-size: 26px; }
+      .passo-bonus .passo-card { border: 2px solid #f2c14e; }
+      .passo-bonus .entrega { background: #fdf3dc; color: #7a520c; }
+      .passo-bonus .entrega svg { background: #d99a2b; }
+      .btn-metodo { margin-top: 26px; }
+
+      /* Para executar: mockups */
+      .mockups { position: relative; height: 684px; margin: 26px auto 6px; max-width: 420px; font-size: 12px; color: #15302c; }
+      .mk { position: absolute; padding: 12px 14px; border-radius: 14px; background: #fff; box-shadow: 0 22px 44px -22px rgba(10, 47, 42, .5); border: 1px solid #ece7da; }
+      .mk i { display: block; height: 6px; margin-top: 6px; border-radius: 3px; background: #e7ece9; }
+      .mk i.w80 { width: 80%; } .mk i.w60 { width: 60%; }
+      .mk-topo { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: -12px -14px 10px; padding: 8px 14px; border-radius: 14px 14px 0 0; background: #f4f1e8; font-size: 11px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #4d625e; }
+      .mk-topo.escuro { background: #0a423b; color: #fff; }
+      .mk-logo { width: 22px; height: 22px; border-radius: 6px; background: #14776a; flex: none; }
+      .mk-chip { padding: 2px 7px; border-radius: 6px; background: #f2c14e; color: #3b2a05; }
+      .mk-h { font-size: 15px; font-weight: 900; line-height: 1.2; }
+      .mk-sub { margin-top: 3px; font-size: 11px; color: #7a8582; }
+      .mk-sec { margin-top: 10px; font-size: 11px; font-weight: 800; color: #0d5950; }
+      .mk-tab { margin-top: 6px; display: grid; grid-template-columns: 1fr auto; gap: 5px 10px; align-items: center; font-size: 11.5px; }
+      .mk em { display: inline-block; padding: 2px 7px; border-radius: 5px; font-style: normal; font-weight: 800; font-size: 10.5px; }
+      .t-alto { background: #ffb066; } .t-mod { background: #ffe08a; } .t-baixo { background: #9fd5a8; }
+      .s-ok { background: #d1fae5; color: #065f46; } .s-and { background: #dbeafe; color: #1e40af; } .s-pend { background: #f1f5f9; color: #475569; }
+      .mk-linha { display: grid; grid-template-columns: 54px minmax(0, 1fr) 46px 62px; gap: 6px; align-items: center; padding: 7px 0; border-top: 1px solid #f0ede4; font-size: 11.5px; }
+      .mk-linha.mk-cab { border-top: 0; padding-top: 0; font-size: 10px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #7a8582; }
+      .mk-conta { color: #14776a; }
+      .mk-barra { height: 7px; border-radius: 99px; background: #e7ece9; overflow: hidden; margin-bottom: 8px; }
+      .mk-barra i { width: 60%; height: 100%; margin: 0; background: #14776a; }
+      .mk-check p { position: relative; padding: 5px 0 5px 24px; font-size: 12px; font-weight: 600; border-top: 1px solid #f0ede4; }
+      .mk-check p::before { content: ""; position: absolute; left: 0; top: 5px; width: 15px; height: 15px; border-radius: 4px; border: 2px solid #c8d3cf; }
+      .mk-check p.ok { color: #7a8582; text-decoration: line-through; }
+      .mk-check p.ok::before { border-color: #14776a; background: #14776a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center / 11px no-repeat; }
+      .mk-doc { left: 0; top: 0; width: 78%; transform: rotate(-2deg); }
+      .mk-plano { right: 0; top: 230px; width: 94%; z-index: 2; transform: rotate(1.2deg); }
+      .mk-check { left: 2%; top: 448px; width: 72%; z-index: 3; transform: rotate(-1.2deg); }
+      @media (min-width: 768px) {
+        .publicos { grid-template-columns: repeat(3, 1fr); }
+        .placar { grid-template-columns: repeat(3, 1fr); }
+        .placar-item { flex-direction: column; align-items: flex-start; }
+        .casos { grid-template-columns: 1fr 1fr; }
+        .trilha { max-width: 760px; }
+        .btn-metodo { max-width: 460px; }
+        .mockups { height: 484px; max-width: 760px; font-size: 13px; }
+        .mk-doc { width: 46%; } .mk-plano { width: 56%; top: 70px; } .mk-check { left: 18%; width: 40%; top: 250px; }
+      }
+
       @media (min-width: 400px) { .hero h1 { font-size: 30px; } .video { max-width: 300px; } }
       @media (min-width: 768px) {
         section { padding: 80px 0; }
@@ -354,7 +440,7 @@
           <div class="hero-texto">
             <img class="logo" src="images/logo-metodo-conduza.png" alt="Método Conduza NR-01" width="1410" height="503" />
             <p class="kicker">Para quem vai implementar a NR-01 nas empresas</p>
-            <h1>Implemente a NR-01 em cada empresa com segurança. <em>Sem começar do zero.</em></h1>
+            <h1>Implemente a NR-01 com segurança. <em>Sem começar do zero.</em></h1>
             <p class="sub">O passo a passo de um médico do trabalho, com modelos, checklists e plano de ação prontos para adaptar.</p>
           </div>
 
@@ -376,11 +462,7 @@
                 <span>Médico do Trabalho · CRM-MG 31.127</span>
               </div>
             </div>
-            <div class="hero-cta" id="cta-topo">
-              <a class="btn" href="https://pay.hub.la/xhAQCwvuw5clsYsKnYmn">Quero implementar com método<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" /></svg></a>
-              <div class="ancora"><s>De R$ 697</s><em class="economia">Você economiza R$ 400</em><strong>por 12x de R$ 30,18</strong><span>ou R$ 297 à vista</span></div>
-              <p class="selos"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Acesso imediato</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>7 dias de garantia</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Hubla</span></p>
-            </div>
+
           </div>
         </div>
       </section>
@@ -398,6 +480,22 @@
             <p class="balao">Cada empresa nova vira um recomeço.</p>
           </div>
           <p class="lead">Informação sobre a NR-01 não falta. Falta um caminho que você siga do primeiro dia até a entrega. É isso que o Método Conduza organiza.</p>
+        </div>
+      </section>
+
+      <!-- 2a. Para quem é -->
+      <section class="quem">
+        <div class="wrap">
+          <p class="kicker">Para quem é</p>
+          <h2 class="h2">Para quem precisa colocar a NR-01 de pé.</h2>
+          <div class="publicos">
+            <div class="publico"><span class="publico-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 7v5c0 4.4 3.4 8.1 8 9 4.6-.9 8-4.6 8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h3>Técnicos e engenheiros de segurança</h3><p>Que precisam incluir os riscos psicossociais no PGR.</p></div></div>
+            <div class="publico"><span class="publico-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a6 6 0 0 0 12 0V3"/><path d="M12 15v3a3 3 0 0 0 6 0v-2"/><circle cx="18" cy="14" r="2"/></svg></span><div><h3>Médicos do trabalho</h3><p>Que respondem pela saúde ocupacional das empresas que atendem.</p></div></div>
+            <div class="publico"><span class="publico-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><div><h3>Consultores de SST e ergonomistas</h3><p>Que querem um processo que se repete em cada empresa atendida.</p></div></div>
+            <div class="publico"><span class="publico-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3a4 4 0 0 0-4 4v1a3 3 0 0 0 0 6v1a4 4 0 0 0 4 4h1V3z"/><path d="M15 3a4 4 0 0 1 4 4v1a3 3 0 0 1 0 6v1a4 4 0 0 1-4 4h-1V3z"/></svg></span><div><h3>Psicólogos organizacionais</h3><p>Que avaliam fatores psicossociais e precisam chegar a um plano de ação.</p></div></div>
+            <div class="publico"><span class="publico-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 5.5 5.8"/></svg></span><div><h3>RH e gestão de pessoas</h3><p>Que receberam a tarefa de implementar a NR-01 dentro da empresa.</p></div></div>
+            <div class="publico"><span class="publico-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/><path d="M16 9h2a2 2 0 0 1 2 2v10M8 7h4M8 11h4M8 15h4M3 21h18"/></svg></span><div><h3>Donos e gestores</h3><p>Que querem entender o que precisa ser feito e acompanhar do jeito certo.</p></div></div>
+          </div>
         </div>
       </section>
 
@@ -428,23 +526,33 @@
         </div>
       </section>
 
-      <!-- 3. O momento -->
-      <section class="verde">
+      <!-- 3. O momento: multas suspensas, processos correndo -->
+      <section class="verde momento">
         <div class="wrap">
           <p class="kicker">O momento</p>
-          <h2 class="h2">As multas foram suspensas. <span class="ouro">A obrigação continua.</span></h2>
-          <div class="cards">
-            <div class="card-escuro">
-              <h3>Multas suspensas pelo STF</h3>
-              <p>As multas e sanções dos itens psicossociais da NR-01 estão suspensas. A suspensão foi prorrogada por 90 dias, com prazo previsto para dezembro.</p>
+          <h2 class="h2">As multas foram suspensas. <span class="ouro">Os processos, não.</span></h2>
+          <p class="lead lead-claro">O STF suspendeu as multas dos itens psicossociais da NR-01, com prazo previsto para dezembro. A obrigação de gerenciar esses riscos continua. E a Justiça do Trabalho já condena empresas por adoecimento mental.</p>
+          <div class="placar">
+            <div class="placar-item"><span>Multas da fiscalização</span><b class="pausa">Suspensas até dezembro</b></div>
+            <div class="placar-item"><span>Obrigação de gerenciar os riscos</span><b class="ativo">Valendo</b></div>
+            <div class="placar-item"><span>Processos trabalhistas</span><b class="alerta">Correndo</b></div>
+          </div>
+          <div class="casos">
+            <div class="caso">
+              <p class="caso-rotulo">Burnout de uma bancária</p>
+              <p class="caso-valor">R$ 50 mil <small>+ pensão vitalícia</small></p>
+              <p class="caso-txt">Anos de metas abusivas e jornada excessiva. O banco foi condenado e a doença foi reconhecida como ocupacional.</p>
+              <p class="caso-fonte">TRT-2 (SP) · maio de 2026</p>
             </div>
-            <div class="card-escuro">
-              <h3>A obrigação segue valendo</h3>
-              <p>As empresas continuam obrigadas a identificar, avaliar e prevenir os riscos ocupacionais, incluindo os psicossociais.</p>
+            <div class="caso">
+              <p class="caso-rotulo">Ação do Ministério Público do Trabalho</p>
+              <p class="caso-valor">R$ 4 milhões</p>
+              <p class="caso-txt">Dano moral coletivo por assédio e discriminação. Para o tribunal, prevenir riscos psicossociais é dever da empresa mesmo sem a NR-1.</p>
+              <p class="caso-fonte">TRT-1 (RJ) · agosto de 2026</p>
             </div>
           </div>
           <p class="fecho">É a hora de quem implementa ter o processo pronto.</p>
-          <p class="fonte">Fonte: STF, ADPF 1316.</p>
+          <p class="fonte">Fontes: STF, ADPF 1316; TRT-2, processo 1000485-78.2025.5.02.0081; TRT-1, ação civil pública do MPT-RJ.</p>
         </div>
       </section>
 
@@ -473,20 +581,69 @@
         </div>
       </section>
 
-      <!-- 5. O método -->
-      <section class="tom-claro">
+      <!-- 5. O método (trilha) -->
+      <section class="tom-claro" id="metodo">
         <div class="wrap">
           <p class="kicker">O método</p>
           <h2 class="h2">5 etapas. Cada uma termina com uma entrega.</h2>
-          <ol class="etapas">
-            <li class="etapa"><b class="num">1</b><div><h3>Entender a NR-01 na prática</h3><p>O que a norma exige, em linguagem direta.</p><p class="sai">Você sai com: clareza do que fazer</p></div></li>
-            <li class="etapa"><b class="num">2</b><div><h3>Diagnóstico de riscos</h3><p>Ocupacionais e psicossociais, antes de agir.</p><p class="sai">Você sai com: os riscos mapeados</p></div></li>
-            <li class="etapa"><b class="num">3</b><div><h3>Plano de ação</h3><p>Na ordem certa, com prazo realista.</p><p class="sai">Você sai com: um plano com prazos</p></div></li>
-            <li class="etapa"><b class="num">4</b><div><h3>Documentação e evidências</h3><p>O que produzir e como organizar.</p><p class="sai">Você sai com: documentos prontos</p></div></li>
-            <li class="etapa"><b class="num">5</b><div><h3>Gestão contínua</h3><p>Como manter a conformidade no dia a dia.</p><p class="sai">Você sai com: uma rotina de acompanhamento</p></div></li>
-            <li class="etapa etapa-bonus"><b class="num">+</b><div><span class="rotulo-bonus">Bônus</span><h3>Preparação para fiscalizações</h3><p>O que apresentar e como se posicionar.</p><p class="sai">Você sai com: segurança na hora da fiscalização</p></div></li>
+          <div class="resumo-metodo"><span><b>5</b> etapas</span><span><b>5</b> entregas</span><span><b>+1</b> bônus</span></div>
+          <ol class="trilha">
+            <li class="passo">
+              <span class="passo-num">1</span>
+              <div class="passo-card">
+                <p class="passo-etapa">Etapa 1</p>
+                <h3>Entender a NR-01 na prática</h3>
+                <p>O que a norma exige, em linguagem direta.</p>
+                <p class="entrega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Você sai com:</b> clareza do que fazer</span></p>
+              </div>
+            </li>
+            <li class="passo">
+              <span class="passo-num">2</span>
+              <div class="passo-card">
+                <p class="passo-etapa">Etapa 2</p>
+                <h3>Diagnóstico de riscos</h3>
+                <p>Ocupacionais e psicossociais, antes de agir.</p>
+                <p class="entrega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Você sai com:</b> os riscos mapeados</span></p>
+              </div>
+            </li>
+            <li class="passo">
+              <span class="passo-num">3</span>
+              <div class="passo-card">
+                <p class="passo-etapa">Etapa 3</p>
+                <h3>Plano de ação</h3>
+                <p>Na ordem certa, com prazo realista.</p>
+                <p class="entrega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Você sai com:</b> um plano com prazos</span></p>
+              </div>
+            </li>
+            <li class="passo">
+              <span class="passo-num">4</span>
+              <div class="passo-card">
+                <p class="passo-etapa">Etapa 4</p>
+                <h3>Documentação e evidências</h3>
+                <p>O que produzir e como organizar.</p>
+                <p class="entrega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Você sai com:</b> documentos prontos</span></p>
+              </div>
+            </li>
+            <li class="passo">
+              <span class="passo-num">5</span>
+              <div class="passo-card">
+                <p class="passo-etapa">Etapa 5</p>
+                <h3>Gestão contínua</h3>
+                <p>Como manter a conformidade no dia a dia.</p>
+                <p class="entrega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Você sai com:</b> uma rotina de acompanhamento</span></p>
+              </div>
+            </li>
+            <li class="passo passo-bonus">
+              <span class="passo-num">+</span>
+              <div class="passo-card">
+                <p class="passo-etapa">Bônus</p>
+                <h3>Preparação para fiscalizações</h3>
+                <p>O que apresentar e como se posicionar.</p>
+                <p class="entrega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Você sai com:</b> segurança na hora da fiscalização</span></p>
+              </div>
+            </li>
           </ol>
-          <a class="btn" href="https://pay.hub.la/xhAQCwvuw5clsYsKnYmn">Quero seguir as 5 etapas</a>
+          <a class="btn btn-metodo" href="https://pay.hub.la/xhAQCwvuw5clsYsKnYmn">Quero seguir as 5 etapas</a>
         </div>
       </section>
 
@@ -495,10 +652,33 @@
         <div class="wrap narrow">
           <p class="kicker">Para executar</p>
           <h2 class="h2">Você leva o método e as ferramentas para aplicar.</h2>
-          <div class="docs" aria-hidden="true">
-            <div class="doc d1"><b>Modelo de documento</b><i></i><i></i><i></i></div>
-            <div class="doc d2"><b>Plano de ação</b><i></i><i></i><i></i></div>
-            <div class="doc d3"><b>Checklist</b><i></i><i></i><i></i></div>
+          <div class="mockups" aria-hidden="true">
+            <div class="mk mk-doc">
+              <div class="mk-topo"><span class="mk-logo"></span><span>Inventário · NR-01</span></div>
+              <p class="mk-h">Inventário de riscos psicossociais</p>
+              <p class="mk-sub">Empresa: Indústria Exemplo Ltda · Setor: Produção</p>
+              <p class="mk-sec">1. Identificação</p><i></i><i class="w80"></i>
+              <p class="mk-sec">2. Fatores avaliados</p>
+              <div class="mk-tab"><span>Sobrecarga</span><em class="t-alto">Alto</em><span>Falta de apoio</span><em class="t-mod">Moderado</em><span>Clareza da função</span><em class="t-baixo">Baixo</em></div>
+              <p class="mk-sec">3. Conclusão</p><i></i><i class="w60"></i>
+            </div>
+            <div class="mk mk-plano">
+              <div class="mk-topo escuro"><span>Plano de ação</span><span class="mk-chip">PGR</span></div>
+              <div class="mk-linha mk-cab"><span>Risco</span><span>Ação</span><span>Prazo</span><span>Status</span></div>
+              <div class="mk-linha"><span><em class="t-alto">Alto</em></span><span>Rever metas do setor</span><span>30 dias</span><span><em class="s-and">Em curso</em></span></div>
+              <div class="mk-linha"><span><em class="t-mod">Moder.</em></span><span>Treinar lideranças</span><span>60 dias</span><span><em class="s-ok">Feito</em></span></div>
+              <div class="mk-linha"><span><em class="t-mod">Moder.</em></span><span>Canal de escuta</span><span>45 dias</span><span><em class="s-pend">A fazer</em></span></div>
+              <div class="mk-linha"><span><em class="t-baixo">Baixo</em></span><span>Revisar escalas</span><span>90 dias</span><span><em class="s-pend">A fazer</em></span></div>
+            </div>
+            <div class="mk mk-check">
+              <div class="mk-topo"><span>Checklist · Etapa 2</span><span class="mk-conta">3/5</span></div>
+              <div class="mk-barra"><i></i></div>
+              <p class="ok">Levantar setores e funções</p>
+              <p class="ok">Aplicar questionário à equipe</p>
+              <p class="ok">Ouvir lideranças</p>
+              <p>Classificar os riscos</p>
+              <p>Registrar evidências</p>
+            </div>
           </div>
           <p class="ilustrativa">Imagem ilustrativa</p>
           <ul class="check">
@@ -661,19 +841,22 @@
         });
       })();
 
-      // Barra fixa: aparece quando o botão da primeira tela sai da tela e some quando a oferta aparece
+      // Barra fixa (celular): liga quando o topo do método passa do alto da tela e some enquanto a oferta aparece
       (function () {
-        var barra = document.querySelector("[data-barra]"), topo = document.getElementById("cta-topo"), oferta = document.getElementById("oferta");
-        if (!barra || !topo || !oferta || !("IntersectionObserver" in window)) return;
-        var passouTopo = false, naOferta = false;
+        var barra = document.querySelector("[data-barra]"), metodo = document.getElementById("metodo"), oferta = document.getElementById("oferta");
+        if (!barra || !metodo || !oferta) return;
+        var frame = 0;
         function atualiza() {
-          var on = passouTopo && !naOferta;
+          frame = 0;
+          var o = oferta.getBoundingClientRect();
+          var on = metodo.getBoundingClientRect().top < 0 && !(o.top < innerHeight && o.bottom > 0);
           barra.classList.toggle("on", on);
           barra.setAttribute("aria-hidden", on ? "false" : "true");
           barra.querySelector("a").tabIndex = on ? 0 : -1;
         }
-        new IntersectionObserver(function (e) { passouTopo = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; atualiza(); }).observe(topo);
-        new IntersectionObserver(function (e) { naOferta = e[0].isIntersecting; atualiza(); }).observe(oferta);
+        addEventListener("scroll", function () { if (!frame) frame = requestAnimationFrame(atualiza); }, { passive: true });
+        addEventListener("resize", atualiza);
+        atualiza();
       })();
     </script>
 
