@@ -50,7 +50,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Método Conduza NR-01 · Para quem vai implementar a NR-01 nas empresas</title>
-    <meta name="description" content="O passo a passo de um médico do trabalho para implementar a NR-01 em cada cliente, com modelos, checklists e plano de ação prontos para adaptar." />
+    <meta name="description" content="O passo a passo de um médico do trabalho para implementar a NR-01 em cada empresa, com modelos, checklists e plano de ação prontos para adaptar." />
     <meta name="theme-color" content="#0a423b" />
     <link rel="icon" type="image/png" href="images/icone-metodo-conduza.png" />
     <link rel="apple-touch-icon" href="images/icone-metodo-conduza.png" />
@@ -157,6 +157,11 @@
       .btn:hover { filter: brightness(1.05); }
       .btn:active { transform: translateY(2px); }
       .btn svg { width: 22px; height: 22px; flex: none; }
+      .ancora { margin-top: 12px; text-align: center; line-height: 1.25; }
+      .ancora s { display: block; font-size: 17px; color: #7a8582; }
+      .ancora strong { display: block; margin-top: 2px; font-size: 23px; font-weight: 900; color: #0d5950; }
+      .ancora span { display: block; margin-top: 2px; font-size: 18px; font-weight: 600; color: #4d625e; }
+      .valor s { display: block; margin-bottom: 6px; font-size: 19px; color: #7a8582; }
       .preco-linha { margin-top: 12px; text-align: center; font-size: 19px; font-weight: 700; }
       .selos { margin-top: 8px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; font-size: 16px; color: #4d625e; }
       .selos span { display: inline-flex; align-items: center; gap: 6px; }
@@ -288,7 +293,7 @@
       .barra { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: flex; align-items: center; gap: 12px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: #fff; box-shadow: 0 -10px 30px -12px rgba(10, 47, 42, .35); transform: translateY(110%); transition: transform .25s; }
       .barra.on { transform: none; }
       .barra-preco { flex: none; line-height: 1.2; }
-      .barra-preco strong { display: block; font-size: 19px; font-weight: 900; }
+      .barra-preco strong { display: block; font-size: 17px; font-weight: 900; white-space: nowrap; }
       .barra-preco span { font-size: 15px; color: #4d625e; }
       .barra .btn { min-height: 54px; padding: 10px 14px; font-size: 18px; border-bottom-width: 3px; }
 
@@ -312,7 +317,7 @@
         .hero h1 { font-size: 54px; }
         .hero .sub { font-size: 21px; max-width: 34ch; }
         .hero-cta { max-width: 460px; }
-        .hero-cta .preco-linha, .hero-cta .selos { justify-content: flex-start; text-align: left; }
+        .hero-cta .preco-linha, .hero-cta .selos, .hero-cta .ancora { justify-content: flex-start; text-align: left; }
         .video { max-width: 340px; }
       }
 
@@ -320,7 +325,7 @@
   </head>
   <body>
     <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1265535679070235&ev=PageView&noscript=1" alt="" /></noscript>
-    <div class="topo">Acesso imediato · 7 dias de garantia</div>
+    <div class="topo">Acesso imediato e vitalício · 7 dias de garantia</div>
 
     <main>
       <!-- 1. Primeira tela: título, preço e botão; vídeo abaixo do botão no celular e à direita no computador -->
@@ -329,7 +334,7 @@
           <div class="hero-texto">
             <img class="logo" src="images/logo-metodo-conduza.png" alt="Método Conduza NR-01" width="1410" height="503" />
             <p class="kicker">Para quem vai implementar a NR-01 nas empresas</p>
-            <h1>Implemente a NR-01 em cada cliente com segurança. <em>Sem começar do zero.</em></h1>
+            <h1>Implemente a NR-01 em cada empresa com segurança. <em>Sem começar do zero.</em></h1>
             <p class="sub">O passo a passo de um médico do trabalho, com modelos, checklists e plano de ação prontos para adaptar.</p>
           </div>
 
@@ -353,7 +358,7 @@
             </div>
             <div class="hero-cta" id="cta-topo">
               <a class="btn" href="https://pay.hub.la/xhAQCwvuw5clsYsKnYmn">Quero implementar com método<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" /></svg></a>
-              <p class="preco-linha">R$ 297 à vista ou 12x de R$ 30,18</p>
+              <div class="ancora"><s>De R$ 697</s><strong>por 12x de R$ 30,18</strong><span>ou R$ 297 à vista</span></div>
               <p class="selos"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Acesso imediato</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>7 dias de garantia</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Hubla</span></p>
             </div>
           </div>
@@ -364,12 +369,12 @@
       <section>
         <div class="wrap narrow">
           <p class="kicker">Soa familiar?</p>
-          <h2 class="h2">O cliente pediu a NR-01. E agora?</h2>
+          <h2 class="h2">Você precisa implementar a NR-01. E agora?</h2>
           <div class="baloes">
             <p class="balao">Por onde eu começo?</p>
             <p class="balao">Como entra o psicossocial no PGR?</p>
             <p class="balao">Quais documentos eu entrego?</p>
-            <p class="balao">E se o cliente perguntar algo que eu não sei?</p>
+            <p class="balao">E se me perguntarem algo que eu não sei?</p>
             <p class="balao">Cada empresa nova vira um recomeço.</p>
           </div>
           <p class="lead">Informação sobre a NR-01 não falta. Falta um caminho que você siga do primeiro dia até a entrega. É isso que o Método Conduza organiza.</p>
@@ -400,12 +405,12 @@
       <section>
         <div class="wrap narrow">
           <p class="kicker">Teste rápido</p>
-          <h2 class="h2">Você está pronto para implementar a NR-01 num cliente?</h2>
+          <h2 class="h2">Você está pronto para implementar a NR-01 numa empresa?</h2>
           <div class="quiz" data-quiz>
             <div data-quiz-perguntas>
               <p class="quiz-topo">Pergunta <span data-quiz-n>1</span> de 4</p>
               <div class="quiz-barra"><i data-quiz-barra></i></div>
-              <p class="quiz-pergunta" data-quiz-texto>Num cliente novo, você sabe por qual etapa começar?</p>
+              <p class="quiz-pergunta" data-quiz-texto>Numa empresa nova, você sabe por qual etapa começar?</p>
               <div class="quiz-opcoes">
                 <button type="button" data-valor="2">Sim</button>
                 <button type="button" data-valor="1">Mais ou menos</button>
@@ -465,15 +470,15 @@
         </div>
       </section>
 
-      <!-- 7. Um processo para cada cliente -->
+      <!-- 7. Um processo para cada empresa -->
       <section class="verde">
         <div class="wrap">
           <p class="kicker">O que muda no seu trabalho</p>
-          <h2 class="h2">Um processo para cada cliente.</h2>
+          <h2 class="h2">Um processo para cada empresa.</h2>
           <div class="cards">
             <div class="card-escuro ouro-titulo"><h3>O mesmo passo a passo</h3><p>Você aplica as 5 etapas em quantas empresas precisar.</p></div>
-            <div class="card-escuro ouro-titulo"><h3>Modelos que você adapta</h3><p>Cada cliente começa com os documentos já estruturados.</p></div>
-            <div class="card-escuro ouro-titulo"><h3>Resposta pronta</h3><p>Você sabe explicar ao cliente o que vai ser feito e o que ele recebe.</p></div>
+            <div class="card-escuro ouro-titulo"><h3>Modelos que você adapta</h3><p>Cada empresa começa com os documentos já estruturados.</p></div>
+            <div class="card-escuro ouro-titulo"><h3>Resposta pronta</h3><p>Você sabe explicar à empresa o que vai ser feito e o que ela recebe.</p></div>
           </div>
         </div>
       </section>
@@ -506,12 +511,14 @@
           <div class="oferta-caixa">
             <ul class="check" style="margin-top: 0">
               <li>Curso Método Conduza, 5 etapas</li>
+              <li>Acesso vitalício ao curso</li>
               <li>Templates, checklists e modelos</li>
               <li>Plano de ação estruturado</li>
               <li>3 bônus de AEP</li>
             </ul>
             <div class="valor">
-              <small>12x de</small>
+              <s>De R$ 697</s>
+              <small>por 12x de</small>
               <strong>R$ 30,18</strong>
               <span>ou R$ 297 à vista</span>
             </div>
@@ -534,8 +541,8 @@
 
           <h2 class="h2" style="margin-top: 56px">Daqui, são dois caminhos.</h2>
           <div class="caminhos">
-            <div class="caminho c1"><h3>Fechar esta página</h3><ul><li>O próximo cliente começa do zero.</li><li>A dúvida continua: por onde começar?</li></ul></div>
-            <div class="caminho c2"><h3>Entrar no Método Conduza</h3><ul><li>Hoje: acesso a tudo.</li><li>Esta semana: Etapa 1, com o passo a passo do lado.</li><li>No próximo cliente: processo e modelos prontos.</li></ul></div>
+            <div class="caminho c1"><h3>Fechar esta página</h3><ul><li>A próxima empresa começa do zero.</li><li>A dúvida continua: por onde começar?</li></ul></div>
+            <div class="caminho c2"><h3>Entrar no Método Conduza</h3><ul><li>Hoje: acesso a tudo.</li><li>Esta semana: Etapa 1, com o passo a passo do lado.</li><li>Na próxima empresa: processo e modelos prontos.</li></ul></div>
           </div>
           <a class="btn" href="https://pay.hub.la/xhAQCwvuw5clsYsKnYmn">Escolho o caminho 2</a>
           <p class="nota-preco">12x de R$ 30,18 ou R$ 297 à vista · 7 dias de garantia</p>
@@ -551,7 +558,7 @@
             <details><summary>Serve para aplicar em vários clientes?</summary><p>Sim. O mesmo passo a passo e os mesmos modelos servem para cada empresa que você atender.</p></details>
             <details><summary>O curso ensina a vender ou precificar o serviço?</summary><p>Não. O foco é implementar a NR-01 com segurança, do diagnóstico à documentação.</p></details>
             <details><summary>As multas não foram suspensas?</summary><p>As multas dos itens psicossociais estão suspensas pelo STF, com prazo previsto para dezembro. A obrigação de gerenciar os riscos continua.</p></details>
-            <details><summary>Como recebo o acesso?</summary><p>Logo depois da compra, com o curso, os modelos e os bônus.</p></details>
+            <details><summary>Como recebo o acesso?</summary><p>Logo depois da compra, com o curso, os modelos e os bônus. O acesso ao curso é vitalício.</p></details>
             <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia incondicional.</p></details>
           </div>
           <p class="contato">Dúvidas? WhatsApp <a href="https://wa.me/553899034066?text=Ol%C3%A1!%20Vim%20da%20p%C3%A1gina%20do%20M%C3%A9todo%20Conduza%20e%20estou%20com%20uma%20d%C3%BAvida." target="_blank" rel="noopener">(38) 9903-4066</a> · <a href="mailto:atendimento@conduzaocupacional.com.br">atendimento@conduzaocupacional.com.br</a></p>
@@ -566,7 +573,7 @@
 
     <!-- Barra fixa (celular): aparece depois do botão da primeira tela e some na oferta -->
     <div class="barra" data-barra aria-hidden="true">
-      <p class="barra-preco"><strong>R$ 297</strong><span>ou 12x R$ 30,18</span></p>
+      <p class="barra-preco"><strong>12x de R$ 30,18</strong><span>ou R$ 297 à vista</span></p>
       <a class="btn" href="https://pay.hub.la/xhAQCwvuw5clsYsKnYmn" tabindex="-1">Quero o método</a>
     </div>
 
@@ -576,7 +583,7 @@
         var q = document.querySelector("[data-quiz]");
         if (!q) return;
         var perguntas = [
-          "Num cliente novo, você sabe por qual etapa começar?",
+          "Numa empresa nova, você sabe por qual etapa começar?",
           "Você tem um método para avaliar os riscos psicossociais?",
           "Você tem modelos de documentos e de plano de ação prontos para adaptar?",
           "Você sabe que evidências mostrar se a fiscalização pedir?"
@@ -594,7 +601,7 @@
               return;
             }
             var r = pontos >= 7
-              ? ["Pronto", "Você já tem a base. O método organiza tudo num processo que se repete em cada cliente."]
+              ? ["Pronto", "Você já tem a base. O método organiza tudo num processo que se repete em cada empresa."]
               : pontos >= 4
               ? ["Em parte", "Você sabe partes do caminho. O método junta as peças na ordem certa."]
               : ["Começando", "Normal. O método mostra o passo a passo do primeiro dia até a entrega."];
