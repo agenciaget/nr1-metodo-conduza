@@ -487,6 +487,9 @@
       .escala { display: grid; grid-template-columns: repeat(5,1fr); gap: 6px; } .escala i { padding: 6px 0; text-align: center; border: 1.5px solid #d5dfdb; border-radius: 9px; background: #fff; font-style: normal; font-size: 16px; font-weight: 800; } .escala i.on { background: #285d54; border-color: #285d54; color: #fff; }
       .fone-res { display: flex; justify-content: space-between; align-items: center; margin-top: 4px; padding: 10px 12px; border-radius: 12px; background: #fff; font-size: 17px; font-weight: 900; }
       .capa-btn { display: block; width: 34%; max-width: 120px; margin: -64px 0 0 auto; position: relative; padding: 0; border: 1px solid #e4dfd2; border-radius: 8px; overflow: hidden; background: #fff; transform: rotate(5deg); box-shadow: 0 22px 40px -18px rgba(10,47,42,.55); cursor: zoom-in; }
+      .pronto-grid { margin-top: 24px; display: grid; gap: 22px; grid-template-columns: minmax(0,1fr); } .pronto-grid .ficha { margin: 0; background: #fff; box-shadow: 0 22px 44px -30px rgba(10,47,42,.5); } .pronto-grid .check { margin-top: 0; align-content: start; }
+      @media (min-width: 900px) { .pronto-grid { grid-template-columns: minmax(0,1.15fr) minmax(0,1fr); align-items: center; gap: 40px; } }
+      .tom-pronto { background: #f1ece0; }
       .caos { background: #f1ece0; } .caos + .tom-claro { background: #fbf8f1; } #entregaveis { padding-top: 40px; }
       .caos-grid { margin-top: 26px; display: grid; gap: 22px; }
       .arquivos { position: relative; padding: 20px 14px 56px; border-radius: 20px; background: #e9e4d8; }
@@ -633,6 +636,34 @@
         </div>
       </section>
 
+      <section id="pronto" class="tom-pronto">
+        <div class="wrap">
+          <p class="kicker">Já vem pronto</p>
+          <h2 class="h2">51 perigos descritos. Você não escreve do zero.</h2>
+          <p class="lead">Escolha o que observou e o texto técnico já está lá, para revisar e ajustar. Veja um exemplo:</p>
+          <div class="pronto-grid">
+            <article class="ficha">
+              <p class="ficha-topo"><span>1.4 · Riscos biomecânicos</span></p>
+              <p class="ficha-t">Levantamento e transporte manual de cargas ou volumes e/ou pega pobre</p>
+              <dl>
+                <dt>O que observar</dt><dd>Peso acima do recomendado · Pega a mais de 60 cm do corpo · Pega em altura extrema · Carga acima de 10 toneladas no dia · Pega pobre</dd>
+                <dt>Lesões ou agravos</dt><dd>Lombalgia, hérnia de disco, DORT de ombros e coluna, distensões musculares</dd>
+                <dt>Recomendação da NR-17 (trecho)</dt><dd>17.5.2.1: é vedado o levantamento não eventual de cargas com alcance horizontal da pega acima de 60 cm.</dd>
+                <dt>Medida sugerida para o plano</dt><dd>Implantar meios auxiliares (carrinho, paleteira, talha, mesa elevatória), fracionar cargas e colocar pegas.</dd>
+              </dl>
+            </article>
+            <ul class="check">
+              <li>Critérios de observação em cada perigo</li>
+              <li>Possíveis lesões ou agravos</li>
+              <li>Recomendação da NR-17 ligada ao perigo</li>
+              <li>Medida sugerida e hierarquia de controle</li>
+              <li>5 grupos: biomecânicos, mobiliário e equipamentos, organizacionais, ambientais e psicossociais</li>
+              <li>Checklist da NR-17 para anexar ao relatório</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       <section id="como">
         <div class="wrap narrow">
           <p class="kicker">Como funciona</p>
@@ -665,6 +696,15 @@
               <a class="btn" href="https://pay.hub.la/vKGAF8h0wbMVq7FNhddB">Quero fazer isso nas minhas AEPs</a>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section class="verde" id="rastro">
+        <div class="wrap">
+          <p class="kicker">Segurança para quem assina</p>
+          <h2 class="h2">Pediram para ver como você chegou nessa classificação? <span class="ouro">Está registrado.</span></h2>
+          <div class="normas rastro"><div class="card-escuro ouro-titulo"><h3>Critério observado</h3><p>Cada risco guarda, na avaliação, o que você marcou como observado.</p></div><div class="card-escuro ouro-titulo"><h3>Fonte ou circunstância</h3><p>A situação específica aparece junto do perigo no relatório.</p></div><div class="card-escuro ouro-titulo"><h3>Matriz e critérios</h3><p>O relatório explica a matriz 5×5 e o que significa cada nota de probabilidade e severidade.</p></div><div class="card-escuro ouro-titulo"><h3>O que não tem risco</h3><p>O que foi avaliado sem risco também aparece, para comprovar a avaliação.</p></div><div class="card-escuro ouro-titulo"><h3>Fotos do posto</h3><p>Se você tirar, cada foto fica ligada ao perigo.</p></div><div class="card-escuro ouro-titulo"><h3>QR code</h3><p>Quem recebe o relatório pode conferir se ele é autêntico.</p></div></div>
+          <p class="fonte">A avaliação e a responsabilidade técnica são do profissional que assina. O sistema organiza o registro.</p>
         </div>
       </section>
 
@@ -719,6 +759,7 @@
         <div class="wrap narrow">
           <p class="kicker">A oferta</p>
           <h2 class="h2">Um ano de AEP Automatizada.</h2>
+          <p class="lead">Numa planilha pronta, você preenche e ainda monta o relatório. <strong>Aqui o relatório, o inventário e o plano de ação saem gerados</strong>, com revisão e comparação nas próximas avaliações.</p>
           <div class="oferta-caixa">
             <ul class="check" style="margin-top: 0"><li>Empresas e avaliações sem limite</li><li>Use no computador ou no celular, com coleta até sem internet</li><li>5 grupos de risco, com 51 perigos descritos</li><li>Várias funções, atividades e trabalhadores na mesma AEP</li><li>Classificação automática pela matriz 5x5 e indicação de AET</li><li>Inventário de riscos e plano de ação para o PGR</li><li>Checklist da NR-17 anexado ao relatório</li><li>PDF com o seu logo, sua assinatura e QR code de autenticidade</li><li>Revisão já preenchida e comparação entre AEPs</li></ul>
             <div class="valor">
@@ -750,7 +791,7 @@
       <section class="tom-claro">
         <div class="wrap narrow">
           <h2 class="h2">Perguntas frequentes</h2>
-          <div class="faq"><details><summary>Já uso uma planilha. Por que mudar?</summary><p>A planilha calcula, mas o resto continua com você: digitar o que anotou, guardar fotos, controlar versões e montar o documento. Aqui o que você lança já vira relatório.</p></details><details><summary>Sou obrigado a coletar pelo celular?</summary><p>Não. O celular é um diferencial. Você pode anotar como preferir na visita e lançar os resultados depois, no computador.</p></details><details><summary>Preciso instalar alguma coisa?</summary><p>Não. Funciona no navegador do celular, do tablet e do computador.</p></details><details><summary>Funciona sem internet?</summary><p>A coleta pelo celular funciona sem sinal: abra a avaliação com internet antes da visita e continue no local. O que você marcar é enviado quando a conexão voltar. Para emitir o relatório é preciso internet.</p></details><details><summary>E se eu parar no meio?</summary><p>Cada resposta é salva na hora. Você pode fechar e continuar outro dia. A avaliação só fecha quando o relatório é emitido.</p></details><details><summary>Posso avaliar várias funções na mesma AEP?</summary><p>Sim. Cada função tem os seus trabalhadores e as suas atividades, e o relatório reúne tudo.</p></details><details><summary>As fotos são obrigatórias?</summary><p>Não. Se tirar, elas entram no relatório ligadas ao perigo. Sem fotos, o relatório sai normalmente.</p></details><details><summary>Sai com o meu logo?</summary><p>Sim. Em Configurações você envia o seu logo e a sua assinatura.</p></details><details><summary>O sistema faz a avaliação sozinho?</summary><p>Não. Quem observa e avalia é o profissional. O sistema organiza a coleta, faz as contas e monta o documento. A responsabilidade técnica é de quem assina.</p></details><details><summary>Substitui a AET?</summary><p>Não. A AEP é a avaliação preliminar. O sistema indica as situações em que a Análise Ergonômica do Trabalho deve ser feita ou avaliada.</p></details><details><summary>Quanto custa e como renova?</summary><p>R$ 197 à vista ou 12x de R$ 20,02. É uma assinatura anual. Você pode cancelar antes da renovação.</p></details><details><summary>Como recebo o acesso?</summary><p>Depois da compra, crie a sua conta em aep.conduzaocupacional.com.br com o mesmo e-mail usado no pagamento.</p></details><details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso dentro desse prazo e receba o valor de volta.</p></details></div>
+          <div class="faq"><details><summary>Funciona para mim?</summary><p>Funciona para quem faz a AEP: ergonomistas, fisioterapeutas, médicos, técnicos e engenheiros de segurança, consultorias e equipes de SESMT. O sistema traz os textos de apoio e faz as contas. A observação, o julgamento e a responsabilidade técnica continuam sendo do profissional.</p></details><details><summary>Já uso uma planilha. Por que mudar?</summary><p>A planilha calcula, mas o resto continua com você: digitar o que anotou, guardar fotos, controlar versões e montar o documento. Aqui o que você lança já vira relatório.</p></details><details><summary>Sou obrigado a coletar pelo celular?</summary><p>Não. O celular é um diferencial. Você pode anotar como preferir na visita e lançar os resultados depois, no computador.</p></details><details><summary>Preciso instalar alguma coisa?</summary><p>Não. Funciona no navegador do celular, do tablet e do computador.</p></details><details><summary>Funciona sem internet?</summary><p>A coleta pelo celular funciona sem sinal: abra a avaliação com internet antes da visita e continue no local. O que você marcar é enviado quando a conexão voltar. Para emitir o relatório é preciso internet.</p></details><details><summary>E se eu parar no meio?</summary><p>Cada resposta é salva na hora. Você pode fechar e continuar outro dia. A avaliação só fecha quando o relatório é emitido.</p></details><details><summary>Posso avaliar várias funções na mesma AEP?</summary><p>Sim. Cada função tem os seus trabalhadores e as suas atividades, e o relatório reúne tudo.</p></details><details><summary>As fotos são obrigatórias?</summary><p>Não. Se tirar, elas entram no relatório ligadas ao perigo. Sem fotos, o relatório sai normalmente.</p></details><details><summary>Sai com o meu logo?</summary><p>Sim. Em Configurações você envia o seu logo e a sua assinatura.</p></details><details><summary>O sistema faz a avaliação sozinho?</summary><p>Não. Quem observa e avalia é o profissional. O sistema organiza a coleta, faz as contas e monta o documento. A responsabilidade técnica é de quem assina.</p></details><details><summary>Substitui a AET?</summary><p>Não. A AEP é a avaliação preliminar. O sistema indica as situações em que a Análise Ergonômica do Trabalho deve ser feita ou avaliada.</p></details><details><summary>Quanto custa e como renova?</summary><p>R$ 197 à vista ou 12x de R$ 20,02. É uma assinatura anual. Você pode cancelar antes da renovação.</p></details><details><summary>Como recebo o acesso?</summary><p>Depois da compra, crie a sua conta em aep.conduzaocupacional.com.br com o mesmo e-mail usado no pagamento.</p></details><details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso dentro desse prazo e receba o valor de volta.</p></details></div>
           <p class="contato"><span class="contato-linha">Dúvidas? WhatsApp <a class="nowrap" href="https://wa.me/553899034066?text=Ol%C3%A1%21%20Vim%20da%20p%C3%A1gina%20da%20AEP%20Automatizada%20e%20estou%20com%20uma%20d%C3%BAvida." target="_blank" rel="noopener">(38) 9903-4066</a></span><span class="contato-linha">E-mail: <a class="email" href="mailto:atendimento@conduzaocupacional.com.br">atendimento@conduzaocupacional.com.br</a></span></p>
         </div>
       </section>
