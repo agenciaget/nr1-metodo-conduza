@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AEP Automatizada · Chega de AEP em planilha</title>
+    <title>AEP Automatizada · Relatório, inventário e plano de ação prontos</title>
     <meta name="description" content="Faça a Avaliação Ergonômica Preliminar da NR-17 sem planilha: lance o que observou e gere o relatório em PDF com inventário de riscos e plano de ação." />
-    <meta property="og:title" content="AEP Automatizada · Chega de AEP em planilha" />
+    <meta property="og:title" content="AEP Automatizada · Avalie uma vez e receba a AEP pronta" />
     <meta property="og:description" content="Lance o que você observou, veja os riscos classificados e entregue o relatório pronto para o PGR." />
     <meta property="og:image" content="https://nr1.conduzaocupacional.com.br/aep/images/pdf-capa.jpg" />
     <link rel="canonical" href="https://nr1.conduzaocupacional.com.br/aep" />
@@ -487,7 +487,7 @@
       .escala { display: grid; grid-template-columns: repeat(5,1fr); gap: 6px; } .escala i { padding: 6px 0; text-align: center; border: 1.5px solid #d5dfdb; border-radius: 9px; background: #fff; font-style: normal; font-size: 16px; font-weight: 800; } .escala i.on { background: #285d54; border-color: #285d54; color: #fff; }
       .fone-res { display: flex; justify-content: space-between; align-items: center; margin-top: 4px; padding: 10px 12px; border-radius: 12px; background: #fff; font-size: 17px; font-weight: 900; }
       .capa-btn { display: block; width: 34%; max-width: 120px; margin: -64px 0 0 auto; position: relative; padding: 0; border: 1px solid #e4dfd2; border-radius: 8px; overflow: hidden; background: #fff; transform: rotate(5deg); box-shadow: 0 22px 40px -18px rgba(10,47,42,.55); cursor: zoom-in; }
-      .caos { background: #fbf8f1; }
+      .caos { background: #f1ece0; } .caos + .tom-claro { background: #fbf8f1; } #entregaveis { padding-top: 40px; }
       .caos-grid { margin-top: 26px; display: grid; gap: 22px; }
       .arquivos { position: relative; padding: 20px 14px 56px; border-radius: 20px; background: #e9e4d8; }
       .arq { display: flex; align-items: center; gap: 10px; margin-top: 10px; padding: 13px 14px; border-radius: 12px; background: #fff; font-size: 15px; font-weight: 700; line-height: 1.3; box-shadow: 0 10px 20px -14px rgba(10,47,42,.6); min-width: 0; }
@@ -544,9 +544,9 @@
         <div class="wrap hero-grid">
           <div class="hero-texto">
             <img class="logo" src="/aep/images/logo-aep.png" alt="AEP Automatizada" />
-            <p class="kicker">Para quem faz Avaliação Ergonômica Preliminar</p>
-            <h1>Chega de AEP em planilha. <em>Lance o que observou e entregue o relatório pronto.</em></h1>
-            <p class="sub">O sistema classifica os riscos e monta o PDF com inventário e plano de ação para o PGR. No computador ou, se quiser, no celular durante a visita.</p>
+            <p class="kicker">Software para quem faz AEP (NR-17)</p>
+            <h1>Avalie uma vez e receba a AEP pronta: <em>relatório, inventário e plano de ação.</em></h1>
+            <p class="sub">Chega de planilha e de documento montado à mão. Você lança o que observou, o software classifica os riscos e gera o PDF para entregar à empresa e levar ao PGR.</p>
             <a class="btn btn-claro" href="#entregaveis">Ver o que você entrega ↓</a>
           </div>
           <div class="hero-video">
@@ -576,6 +576,25 @@
               <div><strong>Criada com o Dr. Roberson Caputo</strong><span>Médico do Trabalho · CRM-MG 31.127</span></div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section id="entregaveis">
+        <div class="wrap">
+          <p class="kicker">Os entregáveis</p>
+          <h2 class="h2">É isto que você entrega para a empresa.</h2>
+          <div class="entregaveis">
+            <article class="quadro"><p class="quadro-n">1</p><h3>Resumo executivo</h3><p class="quadro-d">A gerência entende a situação em uma página.</p>
+              <div class="kpis"><div class="kpi"><b>10</b><span>riscos</span></div><div class="kpi"><b>2</b><span>altos</span></div><div class="kpi"><b>6</b><span>moderados</span></div><div class="kpi"><b>2</b><span>baixos</span></div></div><p class="quadro-s">Riscos por grupo</p><div class="graf"><div class="barra-g"><span>Biomecânicos</span><i style="--w:100%"></i><b>6</b></div><div class="barra-g"><span>Mobiliário</span><i style="--w:17%"></i><b>1</b></div><div class="barra-g"><span>Organizacionais</span><i style="--w:17%"></i><b>1</b></div><div class="barra-g"><span>Ambientais</span><i style="--w:17%"></i><b>1</b></div><div class="barra-g"><span>Psicossociais</span><i style="--w:17%"></i><b>1</b></div></div><button type="button" class="ver" data-zoom="/aep/images/pdf-resumo.jpg" aria-label="Ampliar: página real do PDF, resumo executivo">Ver a página real do PDF</button></article>
+            <article class="quadro"><p class="quadro-n">2</p><h3>Inventário de riscos</h3><p class="quadro-d">Cada risco com tudo que o PGR precisa.</p>
+              <div class="ficha"><p class="ficha-topo"><span>1.4 · Biomecânicos</span><span class="selo s-alto">Alto</span></p><p class="ficha-t">Levantamento e transporte manual de cargas</p>
+              <dl><dt>Fonte ou circunstância</dt><dd>Sacos de 25 kg retirados do chão</dd><dt>Lesões ou agravos</dt><dd>Lombalgia, hérnia de disco, DORT de ombros e coluna</dd><dt>Grupo exposto</dt><dd>Auxiliar de produção · Setor Produção</dd><dt>Medidas existentes</dt><dd>Carrinho plataforma disponível</dd></dl></div><button type="button" class="ver" data-zoom="/aep/images/pdf-inventario.jpg" aria-label="Ampliar: página real do PDF, inventário de riscos">Ver a página real do PDF</button></article>
+            <article class="quadro"><p class="quadro-n">3</p><h3>Plano de ação</h3><p class="quadro-d">O que fazer, até quando e como está. Também sai em Excel.</p>
+              <ul class="acoes"><li><p class="acao-topo"><span class="selo s-alto">Alto</span><span class="prazo">Até 30 dias</span></p><p class="acao-t">1.4 · Levantamento de cargas</p><p class="acao-m">Implantar meios auxiliares e fracionar cargas.</p><p class="status st-ok">Concluída</p></li><li><p class="acao-topo"><span class="selo s-mod">Moderado</span><span class="prazo">Até 90 dias</span></p><p class="acao-t">1.10 · Flexão da coluna</p><p class="acao-m">Elevar os níveis de pega e fazer rodízio.</p><p class="status st-and">Em andamento</p></li></ul><button type="button" class="ver" data-zoom="/aep/images/pdf-plano.jpg" aria-label="Ampliar: página real do PDF, plano de ação">Ver a página real do PDF</button></article>
+            <article class="quadro"><p class="quadro-n">4</p><h3>Comparação entre avaliações</h3><p class="quadro-d">Na reavaliação, a revisão já vem preenchida. Você muda o que mudou.</p>
+              <p class="veredito">As condições de trabalho melhoraram</p><ul class="comp"><li><span>Riscos altos</span><b class="de">2</b><i>→</i><b class="melhor">0</b></li><li><span>Indicação de AET</span><b class="de">2</b><i>→</i><b class="melhor">0</b></li><li><span>Riscos moderados</span><b class="de">6</b><i>→</i><b class="igual">6</b></li><li><span>Riscos baixos</span><b class="de">2</b><i>→</i><b class="igual">4</b></li></ul><button type="button" class="ver" data-zoom="/aep/images/pdf-comparacao.jpg" aria-label="Ampliar: página real do PDF, comparação">Ver a página real do PDF</button></article>
+          </div>
+          <p class="exemplo">Exemplos com empresa e dados fictícios, no formato gerado pelo sistema.</p>
         </div>
       </section>
 
@@ -621,25 +640,6 @@
           <ol class="trilha"><li class="passo"><span class="passo-num">1</span><div class="passo-card"><p class="passo-etapa">Passo 1</p><h3>Cadastre a empresa</h3><p>Digite o CNPJ e os dados vêm preenchidos para você conferir.</p><p class="entrega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Você sai com:</b> o cadastro pronto</span></p></div></li><li class="passo"><span class="passo-num">2</span><div class="passo-card"><p class="passo-etapa">Passo 2</p><h3>Monte as funções e atividades</h3><p>Várias funções na mesma AEP, cada uma com os seus trabalhadores e atividades.</p><p class="entrega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Você sai com:</b> o roteiro da visita</span></p></div></li><li class="passo"><span class="passo-num">3</span><div class="passo-card"><p class="passo-etapa">Passo 3</p><h3>Lance o que você observou</h3><p>Já coletou? Passe os resultados para o sistema. Marque o que viu, dê probabilidade e severidade e anexe fotos, se tiver. Salva sozinho.</p><p class="entrega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Você sai com:</b> os dados organizados num lugar só</span></p></div></li><li class="passo"><span class="passo-num">4</span><div class="passo-card"><p class="passo-etapa">Passo 4</p><h3>Confira os resultados</h3><p>O sistema classifica os riscos pela matriz 5x5 e mostra o que é prioritário e o que pede AET.</p><p class="entrega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Você sai com:</b> riscos classificados e gráficos</span></p></div></li><li class="passo"><span class="passo-num">5</span><div class="passo-card"><p class="passo-etapa">Passo 5</p><h3>Emita o relatório</h3><p>Revise a conclusão e o plano de ação e gere o PDF com o seu logo e QR code.</p><p class="entrega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Você sai com:</b> o documento pronto para assinar</span></p></div></li></ol>
           <div class="diferencial"><p class="dif-rotulo">Diferencial, não obrigação</p><h3>Se quiser, colete direto no posto, pelo celular.</h3><p>Funciona até sem internet e envia quando o sinal voltar. Prefere anotar na visita e lançar depois no computador? Também pode.</p></div>
           <a class="btn btn-metodo" href="https://pay.hub.la/vKGAF8h0wbMVq7FNhddB">Quero fazer assim</a>
-        </div>
-      </section>
-
-      <section id="entregaveis">
-        <div class="wrap">
-          <p class="kicker">Os entregáveis</p>
-          <h2 class="h2">É isto que você entrega para a empresa.</h2>
-          <div class="entregaveis">
-            <article class="quadro"><p class="quadro-n">1</p><h3>Resumo executivo</h3><p class="quadro-d">A gerência entende a situação em uma página.</p>
-              <div class="kpis"><div class="kpi"><b>10</b><span>riscos</span></div><div class="kpi"><b>2</b><span>altos</span></div><div class="kpi"><b>6</b><span>moderados</span></div><div class="kpi"><b>2</b><span>baixos</span></div></div><p class="quadro-s">Riscos por grupo</p><div class="graf"><div class="barra-g"><span>Biomecânicos</span><i style="--w:100%"></i><b>6</b></div><div class="barra-g"><span>Mobiliário</span><i style="--w:17%"></i><b>1</b></div><div class="barra-g"><span>Organizacionais</span><i style="--w:17%"></i><b>1</b></div><div class="barra-g"><span>Ambientais</span><i style="--w:17%"></i><b>1</b></div><div class="barra-g"><span>Psicossociais</span><i style="--w:17%"></i><b>1</b></div></div><button type="button" class="ver" data-zoom="/aep/images/pdf-resumo.jpg" aria-label="Ampliar: página real do PDF, resumo executivo">Ver a página real do PDF</button></article>
-            <article class="quadro"><p class="quadro-n">2</p><h3>Inventário de riscos</h3><p class="quadro-d">Cada risco com tudo que o PGR precisa.</p>
-              <div class="ficha"><p class="ficha-topo"><span>1.4 · Biomecânicos</span><span class="selo s-alto">Alto</span></p><p class="ficha-t">Levantamento e transporte manual de cargas</p>
-              <dl><dt>Fonte ou circunstância</dt><dd>Sacos de 25 kg retirados do chão</dd><dt>Lesões ou agravos</dt><dd>Lombalgia, hérnia de disco, DORT de ombros e coluna</dd><dt>Grupo exposto</dt><dd>Auxiliar de produção · Setor Produção</dd><dt>Medidas existentes</dt><dd>Carrinho plataforma disponível</dd></dl></div><button type="button" class="ver" data-zoom="/aep/images/pdf-inventario.jpg" aria-label="Ampliar: página real do PDF, inventário de riscos">Ver a página real do PDF</button></article>
-            <article class="quadro"><p class="quadro-n">3</p><h3>Plano de ação</h3><p class="quadro-d">O que fazer, até quando e como está. Também sai em Excel.</p>
-              <ul class="acoes"><li><p class="acao-topo"><span class="selo s-alto">Alto</span><span class="prazo">Até 30 dias</span></p><p class="acao-t">1.4 · Levantamento de cargas</p><p class="acao-m">Implantar meios auxiliares e fracionar cargas.</p><p class="status st-ok">Concluída</p></li><li><p class="acao-topo"><span class="selo s-mod">Moderado</span><span class="prazo">Até 90 dias</span></p><p class="acao-t">1.10 · Flexão da coluna</p><p class="acao-m">Elevar os níveis de pega e fazer rodízio.</p><p class="status st-and">Em andamento</p></li></ul><button type="button" class="ver" data-zoom="/aep/images/pdf-plano.jpg" aria-label="Ampliar: página real do PDF, plano de ação">Ver a página real do PDF</button></article>
-            <article class="quadro"><p class="quadro-n">4</p><h3>Comparação entre avaliações</h3><p class="quadro-d">Na reavaliação, a revisão já vem preenchida. Você muda o que mudou.</p>
-              <p class="veredito">As condições de trabalho melhoraram</p><ul class="comp"><li><span>Riscos altos</span><b class="de">2</b><i>→</i><b class="melhor">0</b></li><li><span>Indicação de AET</span><b class="de">2</b><i>→</i><b class="melhor">0</b></li><li><span>Riscos moderados</span><b class="de">6</b><i>→</i><b class="igual">6</b></li><li><span>Riscos baixos</span><b class="de">2</b><i>→</i><b class="igual">4</b></li></ul><button type="button" class="ver" data-zoom="/aep/images/pdf-comparacao.jpg" aria-label="Ampliar: página real do PDF, comparação">Ver a página real do PDF</button></article>
-          </div>
-          <p class="exemplo">Exemplos com empresa e dados fictícios, no formato gerado pelo sistema.</p>
         </div>
       </section>
 
