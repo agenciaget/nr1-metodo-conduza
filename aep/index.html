@@ -792,12 +792,12 @@
         r.addEventListener("input", atualiza); atualiza();
       })();
       (function () {
-        var barra = document.querySelector("[data-barra]"), metodo = document.getElementById("como"), oferta = document.getElementById("oferta");
+        var barra = document.querySelector("[data-barra]"), topo = document.querySelector(".hero"), oferta = document.getElementById("oferta");
         var frame = 0;
         function atualiza() {
           frame = 0;
           var o = oferta.getBoundingClientRect();
-          var on = metodo.getBoundingClientRect().top < 0 && !(o.top < innerHeight && o.bottom > 0);
+          var on = topo.getBoundingClientRect().bottom < 80 && !(o.top < innerHeight && o.bottom > 0);
           barra.classList.toggle("on", on);
           barra.setAttribute("aria-hidden", on ? "false" : "true");
           barra.querySelector("a").tabIndex = on ? 0 : -1;
