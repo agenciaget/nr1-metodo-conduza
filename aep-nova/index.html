@@ -795,7 +795,7 @@
     </style>
   </head>
   <body>
-    <p class="topo"><b>Preço de lançamento</b> - encerra em breve</p>
+    <p class="topo"><b>Preço de lançamento</b> ativo hoje, <span data-hoje></span></p>
     <main>
       <section class="hero">
         <div class="wrap hero-grid">
@@ -1198,5 +1198,6 @@
         setInterval(function () { if (auto) m(v.getAttribute("data-modo") === "pl" ? "ae" : "pl"); }, 2600);
       })();
     </script>
-  </body>
+  <script>(function(){var d=new Date(),s=('0'+d.getDate()).slice(-2)+'/'+('0'+(d.getMonth()+1)).slice(-2);document.querySelectorAll('[data-hoje]').forEach(function(e){e.textContent=s;});})();</script>
+</body>
 </html>
