@@ -1,8 +1,32 @@
 {
+  "redirects": [
+    {
+      "source": "/aep-nova",
+      "destination": "/aep",
+      "permanent": false
+    },
+    {
+      "source": "/aep-nova/:path*",
+      "destination": "/aep",
+      "permanent": false
+    }
+  ],
   "rewrites": [
-    { "source": "/upsell", "destination": "https://conduza-upsell.vercel.app/upsell" },
-    { "source": "/upsell/:path*", "destination": "https://conduza-upsell.vercel.app/upsell/:path*" },
-    { "source": "/downsell", "destination": "https://conduza-upsell.vercel.app/downsell" },
-    { "source": "/_next/:path*", "destination": "https://conduza-upsell.vercel.app/_next/:path*" }
+    {
+      "source": "/upsell",
+      "destination": "https://conduza-upsell.vercel.app/upsell"
+    },
+    {
+      "source": "/upsell/:path*",
+      "destination": "https://conduza-upsell.vercel.app/upsell/:path*"
+    },
+    {
+      "source": "/downsell",
+      "destination": "https://conduza-upsell.vercel.app/downsell"
+    },
+    {
+      "source": "/_next/:path*",
+      "destination": "https://conduza-upsell.vercel.app/_next/:path*"
+    }
   ]
 }
