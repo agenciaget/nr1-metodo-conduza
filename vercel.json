@@ -24,6 +24,7 @@
       "source": "/downsell",
       "destination": "https://conduza-upsell.vercel.app/downsell"
     },
+    { "source": "/obrigado-aep", "destination": "https://conduza-upsell.vercel.app/obrigado-aep" },
     {
       "source": "/_next/:path*",
       "destination": "https://conduza-upsell.vercel.app/_next/:path*"
