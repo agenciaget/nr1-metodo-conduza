@@ -9,6 +9,11 @@
       "source": "/aep-nova/:path*",
       "destination": "/aep",
       "permanent": false
+    },
+    {
+      "source": "/upsell-curso",
+      "destination": "/upsell/curso",
+      "permanent": false
     }
   ],
   "rewrites": [
