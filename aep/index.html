@@ -806,34 +806,59 @@
       .mk-prop .pp-ass i { height: 0; padding: 0; margin-top: 0; background: none; box-shadow: none; }
       .mk-prop .pp-ass i::after { display: none; }
     </style>
+    <style>
+      /* cópia 21/12 */
+      .publico { display: inline-block; margin-top: 12px; padding: 7px 14px; border-radius: 99px; background: #0e1f1c; color: #f2c14e; font-size: 14px; font-weight: 900; letter-spacing: .02em; text-transform: uppercase; }
+      .mostra { position: relative; width: 100%; max-width: 350px; margin: 0 auto; padding: 26px 0; }
+      .mostra-capa { display: block; width: 63%; margin: 0 auto; padding: 0; border: 1px solid #e4dfd2; border-radius: 10px; overflow: hidden; background: #fff; cursor: zoom-in; box-shadow: 0 30px 50px -24px rgba(10,47,42,.6); }
+      .mostra-capa img { display: block; width: 100%; height: auto; }
+      .seta { position: absolute; margin: 0; padding: 6px 10px; border-radius: 10px; background: #fde68a; color: #4a3500; font-size: 14px; font-weight: 900; line-height: 1.2; white-space: nowrap; box-shadow: 0 12px 20px -12px rgba(0,0,0,.45); }
+      .s-logo { top: 0; right: 4%; }
+      .s-qr { bottom: 0; right: 4%; }
+      .s-matriz { left: 3%; top: 52%; display: grid; justify-items: center; gap: 5px; padding: 8px; background: #fff; border: 2px solid #e3a63a; color: #0a2f2a; }
+      .mini-mx { display: grid; grid-template-columns: repeat(5, 13px); grid-auto-rows: 13px; gap: 2px; }
+      .mini-mx i { border-radius: 3px; }
+      .hero-acao .sub { margin: 0 0 16px; }
+      .hero-acao .autor { margin-top: 18px; }
+      @media (max-width: 767px) { .hero .logo { width: 156px; height: auto; } .publico { margin-top: 10px; } }
+      .sec-btn { margin: 20px auto 0; max-width: 460px; }
+      .semrisco { margin-top: 26px; padding: 22px 20px; border-radius: 20px; border: 2px solid #3fc055; background: #f0faf2; }
+      .semrisco h3 { font-size: 24px; line-height: 1.2; font-weight: 900; color: #0a2f2a; }
+      .semrisco p { margin-top: 8px; font-size: 18px; color: #3b524e; }
+      .resolve-sec { background: #fff; }
+      .resolve { margin-top: 22px; display: grid; gap: 12px; }
+      .resolve article { padding: 18px; border-radius: 18px; background: #f3f7f5; }
+      .resolve h3 { font-size: 20px; line-height: 1.25; font-weight: 800; color: #0a2f2a; }
+      .resolve p { margin-top: 8px; font-size: 18px; line-height: 1.5; color: #3b524e; }
+      .resolve-limite { margin-top: 18px; font-weight: 800; text-align: center; color: #0a2f2a; }
+      .caos .lead.antes { margin-top: 14px; }
+      .caos .vira { margin-top: 36px; }
+      .garantia-lead { margin-bottom: 22px; }
+      .of2-intro { margin-top: 14px; font-size: 18px; font-weight: 800; color: #14776a; }
+      @media (min-width: 768px) { .seguro-ic.quatro { grid-template-columns: repeat(4, 1fr); } }
+      @media (min-width: 1024px) { .hero-acao .btn { max-width: 460px; } .hero-acao .sub { max-width: 34ch; font-size: 21px; } .hero-acao .autor { justify-content: flex-start; } }
+    </style>
   </head>
   <body>
-    <p class="topo"><b>Preço de lançamento</b> ativo hoje, <span data-hoje></span></p>
     <main>
       <section class="hero">
         <div class="wrap hero-grid">
           <div class="hero-texto">
             <img class="logo" src="/aep/images/logo-aep.png" alt="AEP Automatizada" />
-            <p class="kicker">Software para quem faz AEP (NR-17)</p>
-            <h1>Sua AEP pronta no mesmo dia da visita, <em>sem montar relatório na mão.</em></h1>
-            <p class="sub">Lance o que você observou. O software classifica os riscos e gera o relatório, o inventário e o plano de ação.</p>
-            <div class="hero-compra">
-              <a class="btn" href="#oferta">Quero a AEP Automatizada</a>
-              
-              
-            </div>
-            
+            <p class="publico">Pra quem faz AEP pra empresas</p>
+            <h1>Seu relatório de AEP pode ficar assim.</h1>
           </div>
           <div class="hero-video">
-            <div class="leque">
-              <button type="button" class="pg pg1" data-zoom="/aep/images/pdf-resumo.jpg" aria-label="Ampliar: resumo executivo"><img src="/aep/images/pdf-resumo.jpg" alt="Resumo executivo do relatório de AEP" /></button>
-              <button type="button" class="pg pg3" data-zoom="/aep/images/pdf-inventario.jpg" aria-label="Ampliar: inventário de riscos"><img src="/aep/images/pdf-inventario.jpg" alt="Inventário de riscos do relatório de AEP" /></button>
-              <button type="button" class="pg pg2" data-zoom="/aep/images/pdf-capa.jpg" aria-label="Ampliar: capa do relatório"><img src="/aep/images/pdf-capa.jpg" alt="Capa do relatório de AEP gerado pelo sistema" /></button>
-              <p class="leque-selo">✓ Gerado pelo sistema</p>
+            <div class="mostra">
+              <button type="button" class="mostra-capa" data-zoom="/aep/images/pdf-capa.jpg" aria-label="Ampliar: capa do relatório"><img src="/aep/images/pdf-capa.jpg" alt="Capa de um relatório de AEP gerado pelo sistema, com empresa fictícia" width="869" height="1228" fetchpriority="high" /></button>
+              <p class="seta s-logo">seu logo ↓</p>
+              <div class="seta s-matriz"><span class="mini-mx" aria-hidden="true"><i class="f-toleravel"></i><i class="f-moderado"></i><i class="f-substancial"></i><i class="f-intoleravel"></i><i class="f-intoleravel"></i><i class="f-toleravel"></i><i class="f-toleravel"></i><i class="f-moderado"></i><i class="f-substancial"></i><i class="f-intoleravel"></i><i class="f-trivial"></i><i class="f-toleravel"></i><i class="f-moderado"></i><i class="f-substancial"></i><i class="f-intoleravel"></i><i class="f-trivial"></i><i class="f-toleravel"></i><i class="f-moderado"></i><i class="f-moderado"></i><i class="f-substancial"></i><i class="f-trivial"></i><i class="f-trivial"></i><i class="f-toleravel"></i><i class="f-moderado"></i><i class="f-moderado"></i></span>matriz 5×5</div>
+              <p class="seta s-qr">↑ QR code</p>
             </div>
-            
           </div>
           <div class="hero-acao">
+            <p class="sub">Marque o que você viu na visita. O sistema classifica os riscos e monta o relatório, o inventário e o plano de ação.</p>
+            <a class="btn" href="#entregaveis">Ver o relatório por dentro ↓</a>
             <div class="autor">
               <img src="/aep/images/dr-roberson.jpg" alt="Dr. Roberson Caputo" width="96" height="96" />
               <div><strong>Criada com o Dr. Roberson Caputo</strong><span>Médico do Trabalho · CRM-MG 31.127</span></div>
@@ -845,7 +870,8 @@
       <section id="entregaveis">
         <div class="wrap">
           <p class="kicker">Os entregáveis</p>
-          <h2 class="h2">É isto que você entrega para a empresa.</h2>
+          <h2 class="h2">É isto que chega na mão do seu cliente.</h2>
+          <p class="lead">A gerência entende a situação em uma página. O PGR recebe o inventário e o plano de ação.</p>
           <div class="entregaveis">
             <article class="quadro"><p class="quadro-n">1</p><h3>Resumo executivo</h3><p class="quadro-d">A gerência entende a situação em uma página.</p><button type="button" class="pagina" data-zoom="/aep/images/pdf-resumo.jpg" aria-label="Ampliar: página real do PDF, resumo executivo"><img src="/aep/images/pdf-resumo.jpg" alt="Página real do PDF: resumo executivo" loading="lazy" /><span>Toque para ampliar</span></button></article>
             <article class="quadro"><p class="quadro-n">2</p><h3>Inventário de riscos</h3><p class="quadro-d">Cada risco com tudo que o PGR precisa.</p><button type="button" class="pagina" data-zoom="/aep/images/pdf-inventario.jpg" aria-label="Ampliar: página real do PDF, inventário de riscos"><img src="/aep/images/pdf-inventario.jpg" alt="Página real do PDF: inventário de riscos" loading="lazy" /><span>Toque para ampliar</span></button></article>
@@ -853,71 +879,29 @@
             <article class="quadro"><p class="quadro-n">4</p><h3>Comparação entre avaliações</h3><p class="quadro-d">Na reavaliação, a revisão já vem preenchida. Você muda o que mudou.</p><button type="button" class="pagina" data-zoom="/aep/images/pdf-comparacao.jpg" aria-label="Ampliar: página real do PDF, comparação"><img src="/aep/images/pdf-comparacao.jpg" alt="Página real do PDF: comparação" loading="lazy" /><span>Toque para ampliar</span></button></article>
           </div>
           <p class="exemplo">Páginas reais geradas pelo sistema, com empresa e dados fictícios.</p>
+          <a class="btn sec-btn" href="#oferta">Quero entregar assim ↓</a>
         </div>
       </section>
 
-
-      <section class="prova-sec">
+      <section class="seguro">
         <div class="wrap">
-          <h2 class="h2 claro">O que mudou pra quem saiu da planilha.</h2>
-          <div class="nums"><p><b>230+</b>profissionais</p><p><b>1.900+</b>AEPs geradas</p><p><b>40 min</b>por AEP</p></div>
-          <figure class="destaque"><span class="aspas">“</span><blockquote>Mandei o PDF pro cliente no mesmo dia da visita.</blockquote><figcaption><span><b>Mariana Lopes</b>Ergonomista · BH</span></figcaption></figure>
-          <div class="mini-depos">
-            <figure><blockquote>“O inventário já sai pronto pro PGR. Acabou o copia e cola.”</blockquote><figcaption><span><b>Carlos Duarte</b>Téc. de Segurança · Campinas</span></figcaption></figure>
-            <figure><blockquote>“Seis empresas, todos os relatórios no mesmo padrão.”</blockquote><figcaption><span><b>Patrícia Nogueira</b>Fisioterapeuta · Curitiba</span></figcaption></figure>
+          <h2 class="h2">Pediram pra ver como você classificou? <span class="hl">Está no relatório.</span></h2>
+          <ul class="seguro-ic quatro"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span>O critério que você marcou</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg><span>A conta da matriz, explicada</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l2-3h4l2 3"/></svg><span>A foto ligada ao perigo</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3M21 14v7h-7"/></svg><span>O código para conferir o documento</span></li></ul>
+          <div class="semrisco"><h3>Não achou risco? Deixe registrado.</h3><p>O perigo que você avaliou e descartou também aparece no relatório.</p></div>
+          <div class="fluxo">
+            <p class="fx fx-aep">AEP</p><p class="fx-seta">→</p>
+            <p class="fx">Inventário de riscos<small>NR-17 · 17.3.5</small></p><p class="fx-seta">+</p>
+            <p class="fx">Plano de ação<small>NR-17 · 17.3.6</small></p><p class="fx-seta">→</p>
+            <p class="fx fx-pgr">PGR</p>
           </div>
-        </div>
-      </section>
-
-      <section class="caos">
-        <div class="wrap">
-          <h2 class="h2">Chega de planilha bagunçada.</h2>
-          <div class="excel-cena">
-            <div class="excel">
-              <div class="xl-barra"><b>X</b>AEP_FINAL_agora_vai (3).xlsx<span>— Excel</span></div>
-              <div class="xl-grade">
-                <i></i><i>A</i><i>B</i><i>C</i><i>D</i>
-                <i>1</i><s>Função</s><s>Perigo</s><s>P × S</s><s>Nível</s>
-                <i>2</i><s>Aux. produção</s><s>Cargas</s><s>4 × 4</s><s class="xl-err">#REF!</s>
-                <i>3</i><s>Expedição</s><s>Postura</s><s>3 × 3</s><s class="xl-err">#VALOR!</s>
-                <i>4</i><s>Abastecimento</s><s>???</s><s></s><s class="xl-err">#REF!</s>
-                <i>5</i><s></s><s></s><s></s><s></s>
-              </div>
-              <div class="xl-abas"><span>final</span><span>final_v2</span><span class="on">agora_vai (3)</span><span>copia</span></div>
-            </div>
-            <p class="postit p1">Qual dessas é a versão certa?</p>
-            <p class="postit p2">Mexi numa fórmula e quebrou tudo.</p>
-            <p class="postit p3">Cadê a foto daquele posto?</p>
-          </div>
-          <p class="lead">O tempo que devia ir pra avaliação vai embora organizando arquivo e montando documento. <strong>Deixe a bagunça para trás.</strong></p>
-        </div>
-      </section>
-
-      <section class="vira-sec">
-        <div class="wrap">
-          <h2 class="h2">O que muda quando você sai da planilha.</h2>
-          <div class="vira" data-vira data-modo="pl">
-            <div class="chave" role="tablist"><button type="button" data-m="pl" aria-selected="true">Na planilha</button><button type="button" data-m="ae">Na AEP Automatizada</button><i></i></div>
-            <ul class="vira-g"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><b>Lançar dados</b><span class="v-pl">Célula por célula</span><span class="v-ae">Um toque na opção</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg><b>Classificar</b><span class="v-pl">Fórmula que quebra</span><span class="v-ae">Na hora, sozinho</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/></svg><b>Fotos</b><span class="v-pl">Soltas na galeria</span><span class="v-ae">Presas ao perigo</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><b>Inventário e plano</b><span class="v-pl">Copiar à mão</span><span class="v-ae">Saem prontos</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg><b>Relatório</b><span class="v-pl">Montar do zero</span><span class="v-ae">PDF com seu logo</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5"/></svg><b>Reavaliação</b><span class="v-pl">Comparar no olho</span><span class="v-ae">Comparação pronta</span></li></ul>
-            <p class="vira-tempo"><span class="v-pl">Uma tarde montando documento</span><span class="v-ae">Relatório no mesmo dia da visita</span></p>
-          </div>
-          <a class="btn vira-btn" href="#oferta">Quero a AEP Automatizada</a>
-        </div>
-      </section>
-
-      <section id="como">
-        <div class="wrap">
-          <h2 class="h2">5 passos, da empresa ao relatório assinado.</h2>
-          <ol class="tr"><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></svg><em>1</em></span><b>Cadastre a empresa</b><small>CNPJ preenche tudo</small></li><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><em>2</em></span><b>Monte funções e atividades</b><small>Roteiro da visita pronto</small></li><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><em>3</em></span><b>Marque o que observou</b><small>Salva sozinho</small></li><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg><em>4</em></span><b>Veja os riscos classificados</b><small>Matriz 5×5 e AET</small></li><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 15l2 2 4-4"/></svg><em>5</em></span><b>Emita o PDF</b><small>Pronto pra assinar</small></li></ol>
-          <p class="tr-cel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Dá pra coletar no celular, até sem internet</p>
-          <a class="btn tr-btn" href="#oferta">Quero a AEP Automatizada</a>
+          <p class="fluxo-t">A NR-17 pede que a AEP vire PGR. Aqui os três saem juntos.</p>
         </div>
       </section>
 
       <section class="tom-claro" id="simulador">
         <div class="wrap">
           <p class="kicker">Experimente agora</p>
-          <h2 class="h2">Toque na matriz e veja o sistema classificar.</h2>
+          <h2 class="h2">Toque na matriz e veja a nota se formar.</h2>
           <p class="lead">Escolha a probabilidade e a severidade de um risco. É a mesma matriz 5x5 que a AEP Automatizada usa.</p>
           <div class="sim" data-sim>
             <div class="sim-matriz">
@@ -939,19 +923,69 @@
         </div>
       </section>
 
-      <section class="seguro">
-        <div class="wrap">
-          <h2 class="h2">Pediram pra ver como você classificou? <span class="hl">Está tudo no relatório.</span></h2>
-          <ul class="seguro-ic"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span>Critério marcado</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg><span>Matriz explicada</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l2-3h4l2 3"/></svg><span>Fotos no perigo</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6z"/></svg><span>O que não tem risco</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3M21 14v7h-7"/></svg><span>QR code de autenticidade</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.3-7-12a7 7 0 0 1 14 0c0 5.7-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Fonte da situação</span></li></ul>
-          <div class="fluxo">
-            <p class="fx fx-aep">AEP</p><p class="fx-seta">→</p>
-            <p class="fx">Inventário de riscos<small>NR-17 · 17.3.5</small></p><p class="fx-seta">+</p>
-            <p class="fx">Plano de ação<small>NR-17 · 17.3.6</small></p><p class="fx-seta">→</p>
-            <p class="fx fx-pgr">PGR</p>
+      <section class="resolve-sec">
+        <div class="wrap narrow">
+          <h2 class="h2">Isso resolve o meu caso?</h2>
+          <div class="resolve">
+            <article><h3>Vai sair um relatório genérico?</h3><p>Ele parte do que você viu: funções, atividades, o que marcou e suas fotos. O sistema traz textos de apoio. O julgamento é seu. Você ajusta o texto antes de emitir.</p></article>
+            <article><h3>Vou saber usar?</h3><p>São 5 passos e cada resposta é salva na hora. Tem aula de 20 minutos, do cadastro ao PDF, e suporte na plataforma. Prefere anotar no papel? Anote e lance depois no computador.</p></article>
+            <article><h3>Serve para a minha função?</h3><p>Serve para quem faz AEP pra empresas, como técnico e engenheiro de segurança, ergonomista, fisioterapeuta, médico do trabalho, consultoria e SESMT.</p></article>
+            <article><h3>E se não servir?</h3><p>Faça uma AEP de verdade. Se não resolver, peça o dinheiro de volta em até 7 dias. Você recebe 100%.</p></article>
           </div>
-          <p class="fluxo-t">A NR-17 pede que a AEP vire PGR. Aqui os três saem juntos.</p>
+          <p class="resolve-limite">Ele não avalia por você e não substitui a AET.</p>
         </div>
       </section>
+
+      <section class="caos">
+        <div class="wrap">
+          <h2 class="h2">Ainda faz AEP no Excel?</h2>
+          <p class="lead antes">Fórmula que quebra. Foto perdida na galeria. Relatório montado na mão.</p>
+          <div class="excel-cena">
+            <div class="excel">
+              <div class="xl-barra"><b>X</b>AEP_FINAL_agora_vai (3).xlsx<span>— Excel</span></div>
+              <div class="xl-grade">
+                <i></i><i>A</i><i>B</i><i>C</i><i>D</i>
+                <i>1</i><s>Função</s><s>Perigo</s><s>P × S</s><s>Nível</s>
+                <i>2</i><s>Aux. produção</s><s>Cargas</s><s>4 × 4</s><s class="xl-err">#REF!</s>
+                <i>3</i><s>Expedição</s><s>Postura</s><s>3 × 3</s><s class="xl-err">#VALOR!</s>
+                <i>4</i><s>Abastecimento</s><s>???</s><s></s><s class="xl-err">#REF!</s>
+                <i>5</i><s></s><s></s><s></s><s></s>
+              </div>
+              <div class="xl-abas"><span>final</span><span>final_v2</span><span class="on">agora_vai (3)</span><span>copia</span></div>
+            </div>
+            <p class="postit p1">Qual dessas é a versão certa?</p>
+            <p class="postit p2">Mexi numa fórmula e quebrou tudo.</p>
+            <p class="postit p3">Cadê a foto daquele posto?</p>
+          </div>
+          <div class="vira" data-vira data-modo="pl">
+            <div class="chave" role="tablist"><button type="button" data-m="pl" aria-selected="true">Na planilha</button><button type="button" data-m="ae">Na AEP Automatizada</button><i></i></div>
+            <ul class="vira-g"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><b>Lançar dados</b><span class="v-pl">Célula por célula</span><span class="v-ae">Um toque na opção</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg><b>Classificar</b><span class="v-pl">Fórmula que quebra</span><span class="v-ae">Na hora, sozinho</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/></svg><b>Fotos</b><span class="v-pl">Soltas na galeria</span><span class="v-ae">Presas ao perigo</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><b>Inventário e plano</b><span class="v-pl">Copiar à mão</span><span class="v-ae">Saem prontos</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg><b>Relatório</b><span class="v-pl">Montar do zero</span><span class="v-ae">PDF com seu logo</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5"/></svg><b>Reavaliação</b><span class="v-pl">Comparar no olho</span><span class="v-ae">Comparação pronta</span></li></ul>
+          </div>
+          <a class="btn vira-btn" href="#oferta">Quero a AEP Automatizada</a>
+        </div>
+      </section>
+
+      <section id="como">
+        <div class="wrap">
+          <h2 class="h2">Da visita ao PDF em 5 passos.</h2>
+          <ol class="tr"><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></svg><em>1</em></span><b>Cadastre a empresa</b><small>CNPJ preenche tudo</small></li><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><em>2</em></span><b>Monte funções e atividades</b><small>Roteiro da visita pronto</small></li><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><em>3</em></span><b>Marque o que observou</b><small>Salva sozinho</small></li><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg><em>4</em></span><b>Veja os riscos classificados</b><small>Matriz 5×5 e AET</small></li><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 15l2 2 4-4"/></svg><em>5</em></span><b>Emita o PDF</b><small>Pronto pra assinar</small></li></ol>
+          <p class="tr-cel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Dá pra coletar no celular, até sem internet</p>
+          <a class="btn tr-btn" href="#oferta">Quero a AEP Automatizada</a>
+        </div>
+      </section>
+
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
 
       
 
@@ -985,7 +1019,7 @@
             <div class="of2-esq">
               <div class="of2-mock" aria-hidden="true"><img class="m1" src="/aep/images/pdf-inventario.jpg" alt="" loading="lazy" /><img class="m2" src="/aep/images/pdf-resumo.jpg" alt="" loading="lazy" /><img class="m3" src="/aep/images/pdf-capa.jpg" alt="" loading="lazy" /></div><p class="of2-selo">Preço de lançamento</p>
               <h2 class="h2">Um ano de AEP Automatizada.</h2>
-              <ul class="of2-itens"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 1 1-12 8 6 6 0 0 1 12-8zM6 8a6 6 0 1 0 12 8"/></svg>Empresas e AEPs sem limite</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></svg>51 perigos com texto pronto</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg>Classificação automática 5×5</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5"/></svg>Inventário e plano pro PGR</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h7v7h-7z"/></svg>PDF com logo e QR code</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Celular, até sem internet</li></ul>
+              <p class="of2-intro">O relatório que você viu, com o seu logo.</p><ul class="of2-itens"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 1 1-12 8 6 6 0 0 1 12-8zM6 8a6 6 0 1 0 12 8"/></svg>Empresas e AEPs sem limite</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></svg>51 perigos com texto pronto</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg>Classificação automática 5×5</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5"/></svg>Inventário e plano pro PGR</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h7v7h-7z"/></svg>PDF com logo e QR code</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Celular, até sem internet</li></ul>
               <p class="of2-bonus">+ 3 bônus: proposta comercial, aula e suporte</p>
             </div>
             <div class="of2-dir">
@@ -1003,8 +1037,8 @@
       <section>
         <div class="wrap narrow">
           <p class="kicker">Garantia</p>
-          <h2 class="h2">Se a sua primeira AEP não sair mais rápido que na planilha, o dinheiro volta.</h2>
-          <ol class="passos"><li><b>1</b>Crie a sua conta e faça uma AEP de verdade.</li><li><b>2</b>Não ganhou tempo? Peça o reembolso em até 7 dias.</li><li><b>3</b>Você recebe 100% do valor de volta, sem pergunta.</li></ol>
+          <h2 class="h2">Faça sua primeira AEP. Se não resolver, o dinheiro volta.</h2>
+          <p class="lead garantia-lead">Crie a conta, faça uma AEP de verdade e, se não era o que esperava, peça o reembolso em até 7 dias.</p>
           
           <a class="btn" href="#oferta">Quero a AEP Automatizada</a>
           <p class="nota-preco"><s>De R$ 197</s> por <b>R$ 97</b> à vista ou 12x de R$ 9,86 · 7 dias de garantia</p>
@@ -1014,7 +1048,7 @@
       <section class="tom-claro">
         <div class="wrap narrow">
           <h2 class="h2">Perguntas frequentes</h2>
-          <div class="faq"><details><summary>Funciona para mim?</summary><p>Funciona para quem faz a AEP: ergonomistas, fisioterapeutas, médicos, técnicos e engenheiros de segurança, consultorias e equipes de SESMT. O sistema traz os textos de apoio e faz as contas. A observação, o julgamento e a responsabilidade técnica continuam sendo do profissional.</p></details><details><summary>Já uso uma planilha. Por que mudar?</summary><p>A planilha calcula, mas o resto continua com você: digitar o que anotou, guardar fotos, controlar versões e montar o documento. Aqui o que você lança já vira relatório.</p></details><details><summary>Sou obrigado a coletar pelo celular?</summary><p>Não. O celular é um diferencial. Você pode anotar como preferir na visita e lançar os resultados depois, no computador.</p></details><details><summary>Preciso instalar alguma coisa?</summary><p>Não. Funciona no navegador do celular, do tablet e do computador.</p></details><details><summary>Funciona sem internet?</summary><p>A coleta pelo celular funciona sem sinal: abra a avaliação com internet antes da visita e continue no local. O que você marcar é enviado quando a conexão voltar. Para emitir o relatório é preciso internet.</p></details><details><summary>E se eu parar no meio?</summary><p>Cada resposta é salva na hora. Você pode fechar e continuar outro dia. A avaliação só fecha quando o relatório é emitido.</p></details><details><summary>Posso avaliar várias funções na mesma AEP?</summary><p>Sim. Cada função tem os seus trabalhadores e as suas atividades, e o relatório reúne tudo.</p></details><details><summary>As fotos são obrigatórias?</summary><p>Não. Se tirar, elas entram no relatório ligadas ao perigo. Sem fotos, o relatório sai normalmente.</p></details><details><summary>Sai com o meu logo?</summary><p>Sim. Em Configurações você envia o seu logo e a sua assinatura.</p></details><details><summary>O sistema faz a avaliação sozinho?</summary><p>Não. Quem observa e avalia é o profissional. O sistema organiza a coleta, faz as contas e monta o documento. A responsabilidade técnica é de quem assina.</p></details><details><summary>Substitui a AET?</summary><p>Não. A AEP é a avaliação preliminar. O sistema indica as situações em que a Análise Ergonômica do Trabalho deve ser feita ou avaliada.</p></details><details><summary>Quanto custa e como renova?</summary><p>No lançamento, de R$ 197 por R$ 97 à vista, ou 12x de R$ 9,86. É uma assinatura anual que renova pelo mesmo valor enquanto estiver ativa, e você pode cancelar antes da renovação.</p></details><details><summary>Como recebo o acesso?</summary><p>Depois da compra, crie a sua conta em aep.conduzaocupacional.com.br com o mesmo e-mail usado no pagamento.</p></details><details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso dentro desse prazo e receba o valor de volta.</p></details></div>
+          <div class="faq"><details><summary>Sou obrigado a coletar pelo celular?</summary><p>Não. O celular é um diferencial. Você pode anotar como preferir na visita e lançar os resultados depois, no computador.</p></details><details><summary>Preciso instalar alguma coisa?</summary><p>Não. Funciona no navegador do celular, do tablet e do computador.</p></details><details><summary>Funciona sem internet?</summary><p>A coleta pelo celular funciona sem sinal: abra a avaliação com internet antes da visita e continue no local. O que você marcar é enviado quando a conexão voltar. Para emitir o relatório é preciso internet.</p></details><details><summary>E se eu parar no meio?</summary><p>Cada resposta é salva na hora. Você pode fechar e continuar outro dia. A avaliação só fecha quando o relatório é emitido.</p></details><details><summary>Posso avaliar várias funções na mesma AEP?</summary><p>Sim. Cada função tem os seus trabalhadores e as suas atividades, e o relatório reúne tudo.</p></details><details><summary>As fotos são obrigatórias?</summary><p>Não. Se tirar, elas entram no relatório ligadas ao perigo. Sem fotos, o relatório sai normalmente.</p></details><details><summary>Sai com o meu logo?</summary><p>Sim. Em Configurações você envia o seu logo e a sua assinatura.</p></details><details><summary>O sistema faz a avaliação sozinho?</summary><p>Não. Quem observa e avalia é o profissional. O sistema organiza a coleta, faz as contas e monta o documento. A responsabilidade técnica é de quem assina.</p></details><details><summary>Substitui a AET?</summary><p>Não. A AEP é a avaliação preliminar. O sistema indica as situações em que a Análise Ergonômica do Trabalho deve ser feita ou avaliada.</p></details><details><summary>Quanto custa e como renova?</summary><p>No lançamento, de R$ 197 por R$ 97 à vista, ou 12x de R$ 9,86. É uma assinatura anual que renova pelo mesmo valor enquanto estiver ativa, e você pode cancelar antes da renovação.</p></details><details><summary>Como recebo o acesso?</summary><p>Depois da compra, crie a sua conta em aep.conduzaocupacional.com.br com o mesmo e-mail usado no pagamento.</p></details></div>
           <p class="contato"><span class="contato-linha">Dúvidas? WhatsApp <a class="nowrap" href="https://wa.me/553899034066?text=Ol%C3%A1%21%20Vim%20da%20p%C3%A1gina%20da%20AEP%20Automatizada%20e%20estou%20com%20uma%20d%C3%BAvida." target="_blank" rel="noopener">(38) 9903-4066</a></span><span class="contato-linha">E-mail: <a class="email" href="mailto:atendimento@conduzaocupacional.com.br">atendimento@conduzaocupacional.com.br</a></span></p>
         </div>
       </section>
@@ -1229,6 +1263,5 @@
         setInterval(function () { if (auto) m(v.getAttribute("data-modo") === "pl" ? "ae" : "pl"); }, 2600);
       })();
     </script>
-  <script>(function(){var d=new Date(),s=('0'+d.getDate()).slice(-2)+'/'+('0'+(d.getMonth()+1)).slice(-2);document.querySelectorAll('[data-hoje]').forEach(function(e){e.textContent=s;});})();</script>
 </body>
 </html>
