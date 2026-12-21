@@ -418,6 +418,29 @@
         .video { max-width: 340px; }
       }
 
+    
+      /* Preço em destaque (topo e fim da página) */
+      .preco { text-align: center; margin-bottom: 12px; line-height: 1.15; }
+      .preco-de { font-size: 19px; font-weight: 700; color: #6b7471; }
+      .preco-de s { font-size: 28px; font-weight: 900; text-decoration-color: #dc2626; text-decoration-thickness: 3px; }
+      .preco-12x { color: #0d5950; white-space: nowrap; }
+      .preco-12x span { font-size: 20px; font-weight: 800; }
+      .preco-12x strong { font-size: 54px; line-height: 1.05; font-weight: 900; letter-spacing: -.035em; }
+      .preco-vista { font-size: 19px; font-weight: 800; color: #15302c; }
+      .preco-ren { margin-top: 4px; font-size: 14px; color: #4d625e; }
+      .hero-compra .preco { margin-bottom: 10px; }
+      .of2-dir .of2-pa { font-size: 20px; }
+      .of2-dir .of2-por { font-size: clamp(68px, 21vw, 96px); white-space: nowrap; letter-spacing: -.045em; }
+      .of2-dir .of2-parc { font-size: 19px; }
+      .of2-dir .of2-ren { font-size: 14px; color: #b9d8cf; }
+      .barra-preco { line-height: 1.15; }
+      .barra-preco .barra-de { display: block; font-size: 14px; font-weight: 700; color: #6b7471; }
+      .barra-preco .barra-de s { opacity: 1; font-size: 16px; font-weight: 800; text-decoration-color: #dc2626; text-decoration-thickness: 2px; }
+      .barra-preco strong { font-size: 24px; color: #0d5950; letter-spacing: -.02em; }
+      .barra-preco strong small { font-size: 14px; font-weight: 800; letter-spacing: 0; }
+      .barra-preco span:last-child { display: block; font-size: 13px; font-weight: 700; }
+      @media (max-width: 359px) { .barra-preco strong { font-size: 20px; } .barra-preco span:last-child { font-size: 12px; } .barra { gap: 8px; padding-left: 10px; padding-right: 10px; } }
+
     </style>
     <style>
       .logo { width: 190px; }
@@ -803,7 +826,8 @@
             <h1>Sua AEP pronta no mesmo dia da visita, <em>sem montar relatório na mão.</em></h1>
             <p class="sub">Lance o que você observou. O software classifica os riscos e gera o relatório, o inventário e o plano de ação.</p>
             <div class="hero-compra">
-              <a class="btn" href="#oferta">Quero a AEP Automatizada</a>
+              <div class="preco"><p class="preco-de">De <s>R$ 197</s></p><p class="preco-12x"><span>12x de</span> <strong>R$ 9,86</strong></p><p class="preco-vista">ou R$ 97 à vista</p><p class="preco-ren">Assinatura anual. Renova por R$ 97/ano, cancele quando quiser.</p></div>
+              <a class="btn" href="https://pay.hub.la/vKGAF8h0wbMVq7FNhddB">Quero a AEP Automatizada</a>
               
               
             </div>
@@ -886,7 +910,7 @@
             <ul class="vira-g"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><b>Lançar dados</b><span class="v-pl">Célula por célula</span><span class="v-ae">Um toque na opção</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg><b>Classificar</b><span class="v-pl">Fórmula que quebra</span><span class="v-ae">Na hora, sozinho</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/></svg><b>Fotos</b><span class="v-pl">Soltas na galeria</span><span class="v-ae">Presas ao perigo</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><b>Inventário e plano</b><span class="v-pl">Copiar à mão</span><span class="v-ae">Saem prontos</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg><b>Relatório</b><span class="v-pl">Montar do zero</span><span class="v-ae">PDF com seu logo</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5"/></svg><b>Reavaliação</b><span class="v-pl">Comparar no olho</span><span class="v-ae">Comparação pronta</span></li></ul>
             <p class="vira-tempo"><span class="v-pl">Uma tarde montando documento</span><span class="v-ae">Relatório no mesmo dia da visita</span></p>
           </div>
-          <a class="btn vira-btn" href="#oferta">Quero a AEP Automatizada</a>
+          <a class="btn vira-btn" href="https://pay.hub.la/vKGAF8h0wbMVq7FNhddB">Quero a AEP Automatizada</a>
         </div>
       </section>
 
@@ -895,7 +919,7 @@
           <h2 class="h2">5 passos, da empresa ao relatório assinado.</h2>
           <ol class="tr"><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></svg><em>1</em></span><b>Cadastre a empresa</b><small>CNPJ preenche tudo</small></li><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><em>2</em></span><b>Monte funções e atividades</b><small>Roteiro da visita pronto</small></li><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><em>3</em></span><b>Marque o que observou</b><small>Salva sozinho</small></li><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg><em>4</em></span><b>Veja os riscos classificados</b><small>Matriz 5×5 e AET</small></li><li><span class="tr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 15l2 2 4-4"/></svg><em>5</em></span><b>Emita o PDF</b><small>Pronto pra assinar</small></li></ol>
           <p class="tr-cel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Dá pra coletar no celular, até sem internet</p>
-          <a class="btn tr-btn" href="#oferta">Quero a AEP Automatizada</a>
+          <a class="btn tr-btn" href="https://pay.hub.la/vKGAF8h0wbMVq7FNhddB">Quero a AEP Automatizada</a>
         </div>
       </section>
 
@@ -918,7 +942,7 @@
                 <div><dt>Análise Ergonômica (AET)</dt><dd data-aet>Não indicada</dd></div>
                 <div><dt>No relatório</dt><dd>Entra no inventário e no plano de ação</dd></div>
               </dl>
-              <a class="btn" href="#oferta">Quero a AEP Automatizada</a>
+              <a class="btn" href="https://pay.hub.la/vKGAF8h0wbMVq7FNhddB">Quero a AEP Automatizada</a>
             </div>
           </div>
         </div>
@@ -974,12 +998,12 @@
               <p class="of2-bonus">+ 3 bônus: proposta comercial, aula e suporte</p>
             </div>
             <div class="of2-dir">
-              <p class="of2-de"><span>De</span> <s>R$ 197</s></p><p class="of2-pa">por apenas</p>
-              <p class="of2-por"><small>R$</small>97<span>/ano</span></p>
-              <p class="of2-parc">à vista ou 12x de R$ 9,86</p>
+              <p class="of2-de"><span>De</span> <s>R$ 197</s></p><p class="of2-pa">12x de</p>
+              <p class="of2-por"><small>R$</small>9,86</p>
+              <p class="of2-parc">ou R$ 97 à vista</p>
               <a class="btn" href="https://pay.hub.la/vKGAF8h0wbMVq7FNhddB">Quero a AEP Automatizada</a>
               <p class="of2-conf"><span>✓ Acesso na hora</span><span>✓ 7 dias de garantia</span><span>✓ Compra segura</span></p>
-              <p class="of2-ren">Renova por R$ 97/ano. Cancele quando quiser.</p>
+              <p class="of2-ren">Assinatura anual. Renova por R$ 97/ano, cancele quando quiser.</p>
             </div>
           </div>
         </div>
@@ -991,8 +1015,9 @@
           <h2 class="h2">Se a sua primeira AEP não sair mais rápido que na planilha, o dinheiro volta.</h2>
           <ol class="passos"><li><b>1</b>Crie a sua conta e faça uma AEP de verdade.</li><li><b>2</b>Não ganhou tempo? Peça o reembolso em até 7 dias.</li><li><b>3</b>Você recebe 100% do valor de volta, sem pergunta.</li></ol>
           
-          <a class="btn" href="#oferta">Quero a AEP Automatizada</a>
-          <p class="nota-preco"><s>De R$ 197</s> por <b>R$ 97</b> à vista ou 12x de R$ 9,86 · 7 dias de garantia</p>
+          <div class="preco"><p class="preco-de">De <s>R$ 197</s></p><p class="preco-12x"><span>12x de</span> <strong>R$ 9,86</strong></p><p class="preco-vista">ou R$ 97 à vista</p><p class="preco-ren">Assinatura anual. Renova por R$ 97/ano, cancele quando quiser.</p></div>
+          <a class="btn" href="https://pay.hub.la/vKGAF8h0wbMVq7FNhddB">Quero a AEP Automatizada</a>
+          <p class="nota-preco">7 dias de garantia</p>
         </div>
       </section>
 
@@ -1008,8 +1033,8 @@
     <footer>AEP Automatizada · Conduza Ocupacional<br />Dr. Roberson Caputo · CRM-MG 31.127 · RQE nº 55.977<br />© 2026 Conduza Ocupacional<br /><a class="entrar" href="https://aep.conduzaocupacional.com.br/entrar">Já sou cliente: entrar</a></footer>
 
     <div class="barra" data-barra aria-hidden="true">
-      <p class="barra-preco"><strong>12x de R$ 9,86</strong><span><s>R$ 197</s> R$ 97 à vista</span></p>
-      <a class="btn" href="#oferta" tabindex="-1">Quero a AEP</a>
+      <p class="barra-preco"><span class="barra-de">De <s>R$ 197</s></span><strong><small>12x de</small> R$ 9,86</strong><span>ou R$ 97 à vista · anual</span></p>
+      <a class="btn" href="https://pay.hub.la/vKGAF8h0wbMVq7FNhddB" tabindex="-1">Quero a AEP</a>
     </div>
     <dialog class="zoom" aria-label="Imagem ampliada"><button type="button">Fechar ✕</button><p class="dica">Arraste para os lados para ler</p><img src="/aep/images/pdf-capa.jpg" alt="" /></dialog>
 
@@ -1034,6 +1059,7 @@
       })();
       (function () {
         var r = document.getElementById("qtd");
+        if (!r) return;
         function atualiza() {
           document.querySelector("[data-qtd]").textContent = r.value;
           document.querySelector("[data-custo]").textContent = (97 / r.value).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
@@ -1061,6 +1087,22 @@
           b.addEventListener("click", function () { img.src = b.getAttribute("data-zoom"); img.alt = b.getAttribute("aria-label"); d.showModal(); d.scrollTop = 0; });
         });
         d.addEventListener("click", function (e) { if (e.target === d || e.target.tagName === "BUTTON") d.close(); });
+      })();
+    </script>
+    <script>
+      (function () {
+        var alvo = document.querySelector("#oferta .of2-dir");
+        if (!alvo || !("IntersectionObserver" in window)) return;
+        var chave = "cz_viu_oferta_aep";
+        try { if (sessionStorage.getItem(chave)) return; } catch (e) {}
+        var obs = new IntersectionObserver(function (itens) {
+          if (!itens.some(function (i) { return i.isIntersecting && i.intersectionRatio >= 0.5; })) return;
+          obs.disconnect();
+          try { sessionStorage.setItem(chave, "1"); } catch (e) {}
+          if (window.fbq) fbq("trackCustom", "ViuOfertaAEP");
+          (window.dataLayer = window.dataLayer || []).push({ event: "viu_oferta_aep" });
+        }, { threshold: 0.5 });
+        obs.observe(alvo);
       })();
     </script>
     <script>
