@@ -72,7 +72,7 @@ function redireciona(req, caminho) {
   return new Response(null, { status: 307, headers: { location: alvo.toString(), "cache-control": "private, no-store" } });
 }
 
-export default async function middleware(req) {
+async function principal(req) {
   const url = new URL(req.url);
   const caminho = url.pathname.replace(/\/+$/, "");
 
@@ -116,4 +116,18 @@ export default async function middleware(req) {
     ? null
     : `${nome}=${encodeURIComponent(escolhida.k + "." + idCurto())}; Max-Age=${TRENTA_DIAS}; Path=/; SameSite=Lax; Secure`;
   return reescreve(req, escolhida.d, cookie);
+}
+
+// Rede de segurança: qualquer erro inesperado entrega a versão A (sem cookie) em vez de uma página de erro.
+export default async function middleware(req) {
+  try {
+    return await principal(req);
+  } catch (e) {
+    try {
+      const caminho = new URL(req.url).pathname.replace(/\/+$/, "");
+      if (caminho === "/aep-a" || caminho === "/aep-b") return new Response(null, { headers: { "x-middleware-next": "1" } });
+      if (caminho === "/t/aep") return reescreve(req, "/aep-a", null);
+    } catch (e2) {}
+    return new Response(null, { status: 307, headers: { location: "/aep", "cache-control": "private, no-store" } });
+  }
 }
