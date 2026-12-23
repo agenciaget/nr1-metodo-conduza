@@ -27,6 +27,9 @@ function dadosPersonalizados(c) {
     value: Number.isFinite(valor) && valor >= 0 && valor < 100000 ? valor : undefined,
     currency: /^[A-Z]{3}$/.test(c.currency || "") ? c.currency : undefined,
     content_name: texto(c.content_name, 120),
+    // Teste A/B: qual teste e qual variante o visitante viu (só letras/números/hífen/underscore)
+    ab_test: /^[a-z0-9-]{1,40}$/.test(c.ab_test || "") ? c.ab_test : undefined,
+    ab_variant: /^[A-Z]$/.test(c.ab_variant || "") ? c.ab_variant : undefined,
   };
   return Object.values(saida).some((v) => v !== undefined) ? saida : undefined;
 }
